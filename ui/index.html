@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+  <meta charset="utf-8">
+  <title>FlowBlue Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./styles.css?v=42">
+</head>
+
+<body>
+  <div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">⚙️</div>
+        <div class="brand-text">
+          <div class="brand-title">FlowBlue</div>
+          <div class="brand-sub brand-user-line">
+            <span id="licenseUser">@user</span>
+            <b id="licenseRole">User</b>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-top">
+        <div class="sidebar-head device-sidebar-head">
+          <button id="openDeviceAllBtn" class="sidebar-device-btn" type="button" onclick="openDeviceModal()">
+            <span>เลือก 📱 Device</span>
+            <span class="device-count" id="deviceCount">0 เครื่อง</span>
+          </button>
+        </div>
+
+        <div id="selectedDeviceCard" class="selected-device-card empty">
+          <div class="selected-device-empty-title">ยังไม่ได้เลือก Device</div>
+        </div>
+
+        <div id="deviceList" class="hidden"></div>
+      </div>
+
+      <div class="sidebar-actions">
+        <button id="startBtn" class="icon-btn primary" onclick="start()">▶ Start</button>
+        <button id="stopBtn" class="icon-btn danger stop-disabled" onclick="stop()" disabled>■ Stop</button>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+      <div class="topbar">
+        <div class="device-header">
+          <span id="deviceTitle">Select a device</span>
+        </div>
+
+        <div class="top-actions">
+          <button id="startAllBtn" class="icon-btn start-all-btn" onclick="startAll()">▶ Start ทั้งหมด</button>
+          <button class="icon-btn stop-all-btn" onclick="stopAll()">⛔ Stop ทั้งหมด</button>
+          <div class="top-random-toggle" title="สุ่มลำดับ F1/F2">
+            <span>🎲 Random</span>
+            <label class="switch">
+              <input id="randomMode" type="checkbox">
+              <span class="slider"></span>
+            </label>
+          </div>
+          <button class="icon-btn glass-btn" onclick="openSettings()">⚙ Settings</button>
+          <button class="icon-btn glass-btn" onclick="loadDevices()">🔄 Refresh</button>
+          <button class="icon-btn glass-btn logout-btn" onclick="logout()">🚪 Logout</button>
+        </div>
+      </div>
+
+      <!-- CONTENT GRID -->
+      <section class="content-grid">
+        <div class="card fill">
+          <div class="section-title">
+            <div class="section-title-left">
+              <span>✍️ แฮชแท็ก</span>
+            </div>
+            <div class="section-tools">
+              <button class="preset-text-btn" type="button" title="เพิ่มแฮชแท็กให้ทุกเครื่อง" onclick="addDefaultCaptionsToAll()">เพิ่มทั้งหมด</button>
+              <button class="preset-icon-btn" type="button" title="ใช้แคปชั่นกลาง" onclick="useDefaultCaptions()">📥</button>
+            </div>
+          </div>
+          <textarea id="captionList" placeholder="
+#เสียสละเพื่อเรา
+#วนลูปความเสียสละ"></textarea>
+        </div>
+
+        <div class="card fill">
+          <div class="section-title">
+            <div class="section-title-left">🔍 คำค้นหา</div>
+            <div class="section-tools">
+              <button class="preset-text-btn" type="button" title="เพิ่มคำค้นหาให้ทุกเครื่อง" onclick="addDefaultSearchesToAll()">เพิ่มทั้งหมด</button>
+            </div>
+          </div>
+          <textarea id="searchList" placeholder="
+กรอกคำค้นหาที่ต้องการ"></textarea>
+        </div>
+
+        <div class="card fill">
+          <div class="section-title">
+            <div class="section-title-left">
+              <span>💬 คอมเมนต์</span>
+            </div>
+            <div class="section-tools">
+              <button class="preset-text-btn" type="button" title="เพิ่มคอมเมนต์ให้ทุกเครื่อง" onclick="addDefaultCommentsToAll()">เพิ่มทั้งหมด</button>
+              <button class="preset-icon-btn" type="button" title="ใช้คอมเมนต์กลาง" onclick="useDefaultComments()">📥</button>
+            </div>
+          </div>
+          <textarea id="commentList" placeholder="
+ขอบคุณที่รับชม
+เป็นกำลังใจให้"></textarea>
+        </div>
+      </section>
+
+      <section class="dashboard-settings-grid" aria-label="ตั้งค่าการทำงานหลัก">
+        <div class="dashboard-settings-panel">
+          <div class="dashboard-settings-title">
+            <span class="dashboard-title-label"><span class="dashboard-title-dot dot-f1"></span><span>F1</span></span>
+            <span class="dashboard-title-actions">
+              <span class="dashboard-switch-control" title="เปิด/ปิดการทำงานของ F1">
+                <span>เปิด</span>
+                <label class="switch">
+                  <input id="runF1" type="checkbox" checked>
+                  <span class="slider"></span>
+                </label>
+              </span>
+              <button class="dashboard-action-btn" type="button" onclick="applyAllFlow1()">Apply All</button>
+            </span>
+          </div>
+          <div id="dashboardFlow1Mount" class="dashboard-settings-body"></div>
+        </div>
+
+        <div class="dashboard-settings-panel">
+          <div class="dashboard-settings-title">
+            <span class="dashboard-title-label"><span class="dashboard-title-dot dot-f2"></span><span>F2</span></span>
+            <span class="dashboard-title-actions">
+              <span class="dashboard-switch-control" title="เปิด/ปิดการทำงานของ F2">
+                <span>เปิด</span>
+                <label class="switch">
+                  <input id="runF2" type="checkbox">
+                  <span class="slider"></span>
+                </label>
+              </span>
+              <button class="dashboard-action-btn" type="button" onclick="applyAllFlow2()">Apply All</button>
+            </span>
+          </div>
+          <div id="dashboardFlow2Mount" class="dashboard-settings-body"></div>
+        </div>
+
+        <div class="dashboard-settings-panel">
+          <div class="dashboard-settings-title">
+            <span class="dashboard-title-label"><span class="dashboard-title-dot dot-post"></span><span>Post</span></span>
+            <span class="dashboard-title-actions">
+              <span class="dashboard-switch-control" title="เปิด/ปิดการโพสต์">
+                <span>เปิด</span>
+                <label class="switch">
+                  <input id="postEnabled" type="checkbox" checked>
+                  <span class="slider"></span>
+                </label>
+              </span>
+              <button class="dashboard-action-btn" type="button" onclick="applyAllPost()">Apply All</button>
+              <button class="dashboard-action-btn" type="button" onclick="savePostSchedule()">บันทึก</button>
+            </span>
+          </div>
+          <div id="dashboardPostMount" class="dashboard-settings-body"></div>
+        </div>
+      </section>
+
+      <!-- LOG -->
+      <section class="card log-card">
+        <div class="log-header">
+          <div class="log-title">
+            📜 Log
+            <div class="log-status"></div>
+          </div>
+          <div class="log-actions">
+            <button class="clear-btn restore-log-btn" type="button" title="เรียก Log ก่อนเคลียร์กลับ" onclick="restoreLog()">🔄</button>
+            <button class="clear-btn" type="button" onclick="clearLog()">เคลียร์</button>
+          </div>
+        </div>
+        <pre id="log"></pre>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- SETTINGS MODAL -->
+  <div class="modal" id="settingsModal">
+    <div class="modal-backdrop" onclick="closeSettings()"></div>
+
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div class="modal-title-wrap">
+          <div class="modal-badge">⚙</div>
+          <div>
+            <div class="modal-title">Settings</div>
+            <div class="modal-sub">เปิดเมื่อจะปรับรูปโพสต์และดีเลย์เพิ่มเติม</div>
+          </div>
+        </div>
+
+        <button class="close-btn" onclick="closeSettings()">×</button>
+      </div>
+
+      <div class="settings-tabs">
+        <button class="tab-btn active" data-tab="flow1" onclick="switchTab('flow1', this)">Flow 1</button>
+        <button class="tab-btn" data-tab="flow2" onclick="switchTab('flow2', this)">Flow 2</button>
+        <button class="tab-btn" data-tab="post" onclick="switchTab('post', this)">Post</button>
+        <button class="tab-btn" data-tab="image" onclick="switchTab('image', this)">Image</button>
+        <button class="tab-btn" data-tab="delay" onclick="switchTab('delay', this)">Delay</button>
+      </div>
+
+      <div class="tab-panels">
+
+        <!-- FLOW 1 -->
+        <div class="tab-panel active" id="tab-flow1">
+          <div class="form-grid two-col compact">
+            <div class="panel-block">
+              <div class="panel-block-title with-apply"><span>🎯 งานหลัก F1</span></div>
+              <div class="fields two-col-fields">
+                <div class="settings-item compact-input">
+                  <label>แอดเพื่อน F1 คน/รอบ</label>
+                  <input id="loops" type="number" value="3">
+                </div>
+
+                <div class="settings-item compact-input">
+                  <label>ทำซ้ำ F1</label>
+                  <input id="rounds" type="number" value="1">
+                </div>
+
+                <div class="settings-item compact-input">
+                  <label>พักรอบหลัก F1 (นาที)</label>
+                  <input id="waitSec" type="number" value="20">
+                </div>
+
+                <div class="settings-item compact-input switch-delay-field">
+                  <label>รอก่อนสลับบัญชี (นาที)</label>
+                  <input id="waitSwitch" type="number" value="0">
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-block">
+              <div class="panel-block-title">🔥 Warmup F1</div>
+              <div class="fields warmup-fields">
+                <div class="settings-item compact-input warmup-full">
+                  <label>Warmup feed F1 (นาที)</label>
+                  <input id="warmupMinutes" type="number" value="">
+                </div>
+
+                <div class="settings-item compact-input">
+                  <label>Min watch F1 (วินาที)</label>
+                  <input id="minWatchSeconds" type="number" value="15">
+                </div>
+
+                <div class="settings-item compact-input">
+                  <label>Max watch F1 (วินาที)</label>
+                  <input id="maxWatchSeconds" type="number" value="30">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FLOW 2 -->
+        <div class="tab-panel" id="tab-flow2">
+          <div class="form-grid two-col compact">
+            <div class="panel-block">
+              <div class="panel-block-title with-apply"><span>🩷 งานหลัก F2</span></div>
+              <div class="fields two-col-fields">
+                <div class="settings-item compact-input">
+                  <label>รอหลัง F1 → F2 (นาที)</label>
+                  <input id="waitAfterF1ToF2" type="number" value="3">
+                </div>
+
+                <div class="settings-item compact-input">
+                  <label>เพิ่มเพื่อน F2</label>
+                  <input id="flow2AddCount" type="number" value="">
+                </div>
+
+                <div class="settings-item compact-input">
+                  <label>ทำซ้ำ F2</label>
+                  <input id="flow2Rounds" type="number" value="1">
+                </div>
+
+                <div class="settings-item compact-input">
+                  <label>พักรอบหลัก F2 (นาที)</label>
+                  <input id="flow2WaitNextRound" type="number" value="10">
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-block">
+              <div class="panel-block-title">🔥 Warmup F2</div>
+              <div class="fields warmup-fields">
+                <div class="settings-item compact-input warmup-full">
+                  <label>Warmup feed F2 (นาที)</label>
+                  <input id="flow2WarmupMinutes" type="number" value="">
+                </div>
+
+                <div class="settings-item compact-input">
+                  <label>Min watch F2 (วินาที)</label>
+                  <input id="flow2MinWatchSeconds" type="number" value="15">
+                </div>
+
+                <div class="settings-item compact-input">
+                  <label>Max watch F2 (วินาที)</label>
+                  <input id="flow2MaxWatchSeconds" type="number" value="30">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DELAY -->
+        <div class="tab-panel" id="tab-delay">
+          <div class="delay-layout">
+            <div class="panel-block delay-block">
+              <div class="panel-block-title">⏱ Delay Controls</div>
+
+              <div class="delay-grid">
+                <div class="settings-item">
+                  <label>Delay short</label>
+                  <input id="ds" type="number" value="800">
+                </div>
+
+                <div class="settings-item">
+                  <label>Delay med</label>
+                  <input id="dm" type="number" value="1200">
+                </div>
+
+                <div class="settings-item">
+                  <label>Delay long</label>
+                  <input id="dl" type="number" value="1500">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- POST -->
+        <div class="tab-panel" id="tab-post">
+          <div class="panel-block post-main-block post-table-mode post-full-table-mode">
+            <div class="post-title-row">
+              <div class="panel-block-title with-apply"><span>📤 ตั้งค่าโพสต์</span></div>
+
+              <div class="post-title-actions">
+                <button class="mini-btn glass dashboard-hide-on-main" onclick="loadPostScheduleForCurrentDevice()">โหลด</button>
+                <input id="postReturnWait" class="post-wait-input top-wait-input" type="number" min="0" placeholder="พัก (นาที)">
+              </div>
+            </div>
+
+            <div id="postScheduleStatus" class="status-note stopped post-inline-status"></div>
+
+            <div class="post-time-board">
+              <div class="post-time-board-head">
+                <label>เวลาโพสต์</label>
+                <button id="mainAddPostTimeBtn" class="mini-btn primary time-add-btn" type="button" onclick="addPostTime()">
+                  + เพิ่มเวลา
+                </button>
+              </div>
+
+              <div class="time-table-shell">
+                <div class="time-list-wrap">
+                  <div id="postTimeList" class="time-list"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      <div class="tab-panel" id="tab-image">
+        <div class="panel-block image-main-block">
+          <div class="panel-block-title">🖼 จัดการรูป/วิดีโอโพสต์</div>
+
+          <!-- แสดงเฉพาะไฟล์ที่เลือกไว้เท่านั้น -->
+          <div class="selected-media-box">
+            <div class="selected-media-head">
+              <div>
+                <div class="selected-media-title">📌 ไฟล์ที่จะโพสต์</div>
+                <div class="selected-media-sub">
+                  ถ้าไม่เลือกไฟล์ ระบบจะใช้คลังไฟล์ทั้งหมดตามปกติ
+                </div>
+              </div>
+
+              <button id="selectedMediaCount" class="selected-media-count" type="button" onclick="randomPickMediaForCurrentDevice()">
+                ใช้คลังทั้งหมด
+              </button>
+            </div>
+
+            <div id="selectedMediaList" class="selected-media-list">
+              <div class="selected-media-empty">
+                ยังไม่ได้เลือกไฟล์ ระบบจะใช้คลังทั้งหมด
+              </div>
+            </div>
+          </div>
+
+          <!-- ปุ่มจัดการ -->
+          <div class="image-action-row image-toolbar">
+            <button class="mini-btn danger" type="button" onclick="clearSelectedPostMedia()">
+              ล้างที่เลือก
+            </button>
+
+            <div class="distribute-work-control">
+              <button class="mini-btn distribute-btn" type="button" onclick="distributePostMediaToDevices()">กระจายงาน</button>
+              <span>จำนวน</span>
+              <input id="postDistributeCount" type="number" min="1" step="1" value="5">
+              <span>คลิป/ช่อง</span>
+            </div>
+
+            <div id="postImageStatus" class="image-status">
+              พร้อมใช้งาน
+            </div>
+          </div>
+
+          <!-- คลังไฟล์ทั้งหมดจากโฟลเดอร์งาน -->
+          <div id="mediaPickerPanel" class="media-picker-panel">
+            <div class="media-picker-head">
+              <div>
+                <div class="media-picker-title">📂 คลังไฟล์ทั้งหมดในโฟลเดอร์งาน</div>
+              </div>
+            </div>
+
+            <div id="postImageList" class="post-image-list"></div>
+          </div>
+        </div>
+      </div>
+      </div>
+
+    </div>
+
+    <div class="modal-foot">
+      <div class="foot-note">ระบบจะบันทึกค่าตาม device</div>
+      <div class="foot-actions">
+        <button class="icon-btn glass-btn" onclick="closeSettings()">ปิด</button>
+      </div>
+    </div>
+  </div>
+  </div>
+
+
+
+  <!-- DEVICE MODAL -->
+  <div class="modal device-modal" id="deviceModal">
+    <div class="modal-backdrop" onclick="closeDeviceModal()"></div>
+
+    <div class="modal-panel device-modal-panel">
+      <div class="modal-head">
+        <div class="modal-title-wrap">
+          <div class="modal-badge">📱</div>
+          <div>
+            <div class="modal-title">Device ทั้งหมด</div>
+            <div class="modal-sub">ติ๊กเลือก Device ที่ต้องการสั่งงาน</div>
+          </div>
+        </div>
+
+        <div class="device-modal-actions">
+          <button id="selectAllDevicesBtn" class="icon-btn primary compact-device-action" type="button" onclick="toggleAllDevices()">เลือกทั้งหมด</button>
+          <button id="clearDeviceSelectionBtn" class="icon-btn glass-btn compact-device-action" type="button" onclick="clearSelectedDevices()">ล้าง</button>
+          <button class="icon-btn glass-btn compact-device-action" type="button" onclick="loadDevices()">🔄 Refresh</button>
+          <button class="close-btn" onclick="closeDeviceModal()">×</button>
+        </div>
+      </div>
+
+      <div class="device-modal-summary">
+        <div>
+          <span>Device ที่เลือก</span>
+          <b id="modalSelectedDeviceName">ยังไม่ได้เลือก</b>
+          <em id="modalSelectedDeviceCount">0 เครื่อง</em>
+        </div>
+        <div>
+          <span>Device ทั้งหมด</span>
+          <b id="modalDeviceTotal">0 เครื่อง</b>
+        </div>
+      </div>
+
+      <div id="allDeviceList" class="all-device-list">
+        <div class="device-empty-state">Loading...</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="imagePreviewModal" class="image-preview-modal" onclick="closeImagePreview()">
+    <img id="imagePreviewImg" class="image-preview-img">
+  </div>
+
+  <div class="app-dialog" id="appDialog" aria-hidden="true">
+    <div class="app-dialog-backdrop"></div>
+    <div class="app-dialog-panel" role="dialog" aria-modal="true" aria-labelledby="appDialogTitle">
+      <div class="app-dialog-icon" id="appDialogIcon">i</div>
+      <div class="app-dialog-content">
+        <div class="app-dialog-eyebrow" id="appDialogEyebrow">FlowBlue</div>
+        <div class="app-dialog-title" id="appDialogTitle">แจ้งเตือน</div>
+        <div class="app-dialog-message" id="appDialogMessage"></div>
+        <div class="app-dialog-details" id="appDialogDetails"></div>
+      </div>
+      <div class="app-dialog-actions">
+        <button class="app-dialog-btn ghost" id="appDialogCancel" type="button">ยกเลิก</button>
+        <button class="app-dialog-btn primary" id="appDialogOk" type="button">ตกลง</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js?v=28"></script>
+</body>
+
+</html>

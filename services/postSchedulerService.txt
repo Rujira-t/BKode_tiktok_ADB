@@ -1,0 +1,146 @@
+const { readScheduleData } = require("../state/postScheduleState");
+const { getBangkokDateParts, buildRoundId } = require("./postRoundService");
+const { isDevicePostedInRound } = require("./postHistoryService");
+
+function normalizeTimes(times) {
+  if (!Array.isArray(times)) return [];
+
+  return times
+    .map((t) => String(t || "").trim())
+    .filter(Boolean)
+    .map((t) => {
+      const m = t.match(/^(\d{1,2}):(\d{1,2})$/);
+      if (!m) return null;
+
+      const hh = String(Number(m[1])).padStart(2, "0");
+      const mm = String(Number(m[2])).padStart(2, "0");
+      return `${hh}:${mm}`;
+    })
+    .filter(Boolean)
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+}
+
+function getAllSchedules() {
+  return readScheduleData();
+}
+
+function getScheduleForDevice(deviceId) {
+  const all = getAllSchedules();
+  return all?.devices?.[deviceId] || null;
+}
+
+function getCurrentBangkokTime() {
+  return getBangkokDateParts(new Date());
+}
+
+function isScheduleEnabled(schedule) {
+  if (!schedule) return false;
+  return schedule.enabled !== false;
+}
+
+function hhmmToMinutes(hhmm = "") {
+  const m = String(hhmm).match(/^(\d{2}):(\d{2})$/);
+  if (!m) return null;
+
+  const hh = Number(m[1]);
+  const mm = Number(m[2]);
+
+  if (Number.isNaN(hh) || Number.isNaN(mm)) return null;
+  if (hh < 0 || hh > 23 || mm < 0 || mm > 59) return null;
+
+  return hh * 60 + mm;
+}
+
+function getDueScheduleTimes(schedule, now) {
+  if (!schedule || !now?.hhmm) return [];
+
+  const nowMinutes = hhmmToMinutes(now.hhmm);
+  if (nowMinutes == null) return [];
+
+  const times = normalizeTimes(schedule.times);
+  if (!times.length) return [];
+
+  return times.filter((timeText) => {
+    const timeMinutes = hhmmToMinutes(timeText);
+    if (timeMinutes == null) return false;
+
+    // ถึงเวลาแล้ว หรือเลยมาแล้วในวันเดียวกัน
+    return timeMinutes <= nowMinutes;
+  });
+}
+
+function getPendingPostCandidate(deviceId) {
+  const schedule = getScheduleForDevice(deviceId);
+
+  if (!isScheduleEnabled(schedule)) {
+    return {
+      shouldRun: false,
+      reason: "schedule-disabled",
+      schedule,
+    };
+  }
+
+  const now = getCurrentBangkokTime();
+  const dueTimes = getDueScheduleTimes(schedule, now);
+
+  if (!dueTimes.length) {
+    return {
+      shouldRun: false,
+      reason: "no-due-schedule-yet",
+      now,
+      schedule,
+    };
+  }
+
+  // หาเวลาเก่าสุดที่ "ถึงแล้วแต่ยังไม่ได้โพสต์"
+  for (const timeText of dueTimes) {
+    const roundId = buildRoundId(new Date(), timeText);
+
+    if (!isDevicePostedInRound(roundId, deviceId)) {
+      return {
+        shouldRun: true,
+        reason: "pending-due-schedule",
+        now,
+        schedule,
+        roundId,
+        matchedTime: timeText,
+        dueTimes,
+      };
+    }
+  }
+
+  return {
+    shouldRun: false,
+    reason: "all-due-schedules-already-posted",
+    now,
+    schedule,
+    dueTimes,
+    alreadyPosted: true,
+  };
+}
+
+function shouldRunAtThisMinute(schedule, now) {
+  if (!schedule || !now?.hhmm) return false;
+
+  const times = normalizeTimes(schedule.times);
+  if (!times.length) return false;
+
+  return times.includes(now.hhmm);
+}
+
+function shouldRunPostNow(deviceId) {
+  return getPendingPostCandidate(deviceId);
+}
+
+module.exports = {
+  normalizeTimes,
+  getAllSchedules,
+  getScheduleForDevice,
+  getCurrentBangkokTime,
+  isScheduleEnabled,
+  hhmmToMinutes,
+  getDueScheduleTimes,
+  getPendingPostCandidate,
+  shouldRunAtThisMinute,
+  shouldRunPostNow,
+};

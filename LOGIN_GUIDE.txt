@@ -1,0 +1,3 @@
+Portable no MySQL
+Login: admin / admin1234
+ระบบใช้ไฟล์ runtime-data/data/auth-local-db.json แทน MySQL

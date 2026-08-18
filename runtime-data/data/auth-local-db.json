@@ -1,0 +1,639 @@
+{
+  "version": 2,
+  "createdAt": "2026-06-08T03:58:04.572Z",
+  "updatedAt": "2026-06-08T14:17:53.910Z",
+  "packages": [
+    {
+      "id": "pkg_5_devices_30_days",
+      "name": "5 เครื่อง / 30 วัน",
+      "maxDevices": 5,
+      "days": 30,
+      "price": "",
+      "active": true,
+      "createdAt": "2026-06-08T03:58:04.573Z",
+      "updatedAt": "2026-06-08T03:58:04.573Z"
+    },
+    {
+      "id": "pkg_10_devices_30_days",
+      "name": "10 เครื่อง / 30 วัน",
+      "maxDevices": 10,
+      "days": 30,
+      "price": "",
+      "active": true,
+      "createdAt": "2026-06-08T03:58:04.573Z",
+      "updatedAt": "2026-06-08T03:58:04.573Z"
+    },
+    {
+      "id": "pkg_20_devices_30_days",
+      "name": "20 เครื่อง / 30 วัน",
+      "maxDevices": 20,
+      "days": 30,
+      "price": "",
+      "active": true,
+      "createdAt": "2026-06-08T03:58:04.573Z",
+      "updatedAt": "2026-06-08T03:58:04.573Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "admin",
+      "username": "admin",
+      "displayName": "FlowBlue Admin",
+      "role": "admin",
+      "passwordHash": "8e8fa98ff5f21bceb9d865e81e6262cd:217264b56adcc8f0a8ab1c2dd5527d3f6bcce0014e46487699b512a1b0bd4860",
+      "packageId": "pkg_20_devices_30_days",
+      "startDate": "2026-06-08",
+      "expireDate": "2036-06-05",
+      "active": true,
+      "note": "local admin",
+      "lastLoginAt": "2026-06-08T13:58:07.961Z",
+      "lastLogoutAt": "",
+      "createdAt": "2026-06-08T03:58:04.572Z",
+      "updatedAt": "2026-06-08T14:17:53.910Z"
+    }
+  ],
+  "devices": [
+    {
+      "customerId": "admin",
+      "deviceId": "CUA6JJWS45INLB4P",
+      "name": "CUA6JJWS45INLB4P",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:17.799Z",
+      "lastSeenAt": "2026-06-08T05:11:09.488Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "9888da354433304e54",
+      "name": "9888da354433304e54",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:40.805Z",
+      "lastSeenAt": "2026-06-08T07:01:44.330Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "988914483746464651",
+      "name": "988914483746464651",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:40.830Z",
+      "lastSeenAt": "2026-06-08T07:01:37.671Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "988954304242524158",
+      "name": "988954304242524158",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:40.873Z",
+      "lastSeenAt": "2026-06-08T07:01:37.695Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "98895a354345495357",
+      "name": "98895a354345495357",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:40.900Z",
+      "lastSeenAt": "2026-06-08T07:01:37.719Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "98899532384a525550",
+      "name": "98899532384a525550",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:40.943Z",
+      "lastSeenAt": "2026-06-08T07:01:37.744Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "98899a314c52354856",
+      "name": "98899a314c52354856",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:40.967Z",
+      "lastSeenAt": "2026-06-08T07:01:37.768Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "98899a325937324849",
+      "name": "98899a325937324849",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.011Z",
+      "lastSeenAt": "2026-06-08T07:01:37.793Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "98899a345a51374a36",
+      "name": "98899a345a51374a36",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.052Z",
+      "lastSeenAt": "2026-06-08T07:01:37.813Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "98899a42463041394d",
+      "name": "98899a42463041394d",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.076Z",
+      "lastSeenAt": "2026-06-08T07:01:37.833Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "9889d6424a4d584c31",
+      "name": "9889d6424a4d584c31",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.100Z",
+      "lastSeenAt": "2026-06-08T07:01:37.845Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "9889db305258584e4f",
+      "name": "9889db305258584e4f",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.115Z",
+      "lastSeenAt": "2026-06-08T07:01:37.853Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "9889db344347315455",
+      "name": "9889db344347315455",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.126Z",
+      "lastSeenAt": "2026-06-08T07:01:37.860Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "9889db355130523730",
+      "name": "9889db355130523730",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.136Z",
+      "lastSeenAt": "2026-06-08T07:01:37.867Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "9889db424e594f4b56",
+      "name": "9889db424e594f4b56",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.146Z",
+      "lastSeenAt": "2026-06-08T07:01:37.875Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "9889db434c47433938",
+      "name": "9889db434c47433938",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.158Z",
+      "lastSeenAt": "2026-06-08T07:01:37.884Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "988a1641464f4c434a",
+      "name": "988a1641464f4c434a",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.171Z",
+      "lastSeenAt": "2026-06-08T07:01:37.895Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "988b1c333035364132",
+      "name": "988b1c333035364132",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.181Z",
+      "lastSeenAt": "2026-06-08T07:01:37.903Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "988b51394b43355256",
+      "name": "988b51394b43355256",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.191Z",
+      "lastSeenAt": "2026-06-08T07:01:37.913Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "988c1234493632394b",
+      "name": "988c1234493632394b",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.200Z",
+      "lastSeenAt": "2026-06-08T07:01:37.920Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "988d91364649455537",
+      "name": "988d91364649455537",
+      "active": true,
+      "firstSeenAt": "2026-06-08T03:58:41.210Z",
+      "lastSeenAt": "2026-06-08T07:01:37.928Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "99OVVG5TTSVG5DKF",
+      "name": "99OVVG5TTSVG5DKF",
+      "active": true,
+      "firstSeenAt": "2026-06-08T06:04:50.406Z",
+      "lastSeenAt": "2026-06-08T14:17:50.712Z"
+    },
+    {
+      "customerId": "admin",
+      "deviceId": "JRTSJB9XFUPZT4KN",
+      "name": "JRTSJB9XFUPZT4KN",
+      "active": true,
+      "firstSeenAt": "2026-06-08T14:08:03.819Z",
+      "lastSeenAt": "2026-06-08T14:17:53.910Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_mq4oknzf_09ac3242",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:10.539Z"
+    },
+    {
+      "id": "log_mq4oktl3_1f6a8edd",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "CUA6JJWS45INLB4P",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:17.799Z"
+    },
+    {
+      "id": "log_mq4olbc6_b4cd82e7",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "9888da354433304e54",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:40.805Z"
+    },
+    {
+      "id": "log_mq4olbcu_7f3859fb",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "988914483746464651",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:40.830Z"
+    },
+    {
+      "id": "log_mq4olbe1_f5ac7914",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "988954304242524158",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:40.873Z"
+    },
+    {
+      "id": "log_mq4olbet_c0b48c6f",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "98895a354345495357",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:40.900Z"
+    },
+    {
+      "id": "log_mq4olbfz_83971560",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "98899532384a525550",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:40.943Z"
+    },
+    {
+      "id": "log_mq4olbgo_6668da7a",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "98899a314c52354856",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:40.967Z"
+    },
+    {
+      "id": "log_mq4olbhv_d8977cc9",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "98899a325937324849",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.011Z"
+    },
+    {
+      "id": "log_mq4olbj1_17a76d68",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "98899a345a51374a36",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.052Z"
+    },
+    {
+      "id": "log_mq4olbjo_322404cf",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "98899a42463041394d",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.076Z"
+    },
+    {
+      "id": "log_mq4olbkc_afc65b11",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "9889d6424a4d584c31",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.100Z"
+    },
+    {
+      "id": "log_mq4olbkr_b5e0531e",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "9889db305258584e4f",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.115Z"
+    },
+    {
+      "id": "log_mq4olbl2_1887d734",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "9889db344347315455",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.126Z"
+    },
+    {
+      "id": "log_mq4olblc_8bbaa2e9",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "9889db355130523730",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.136Z"
+    },
+    {
+      "id": "log_mq4olblm_253cfdbf",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "9889db424e594f4b56",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.146Z"
+    },
+    {
+      "id": "log_mq4olbly_b080da61",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "9889db434c47433938",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.158Z"
+    },
+    {
+      "id": "log_mq4olbmb_74697a38",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "988a1641464f4c434a",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.171Z"
+    },
+    {
+      "id": "log_mq4olbml_f79a9e85",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "988b1c333035364132",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.181Z"
+    },
+    {
+      "id": "log_mq4olbmv_022276f5",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "988b51394b43355256",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.191Z"
+    },
+    {
+      "id": "log_mq4olbn4_42c6208f",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "988c1234493632394b",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.200Z"
+    },
+    {
+      "id": "log_mq4olbne_7f5c8085",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "988d91364649455537",
+      "note": "",
+      "createdAt": "2026-06-08T03:58:41.210Z"
+    },
+    {
+      "id": "log_mq4p8osn_a25db982",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T04:16:51.335Z"
+    },
+    {
+      "id": "log_mq4pspqx_ca52000b",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T04:32:25.689Z"
+    },
+    {
+      "id": "log_mq4qcaxi_3d64ed33",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T04:47:39.607Z"
+    },
+    {
+      "id": "log_mq4qox1e_8a479cbb",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T04:57:28.130Z"
+    },
+    {
+      "id": "log_mq4r5v67_3565edbf",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T05:10:38.864Z"
+    },
+    {
+      "id": "log_mq4t35hg_58b5ae94",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T06:04:31.493Z"
+    },
+    {
+      "id": "log_mq4t3k2u_91d1227e",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "99OVVG5TTSVG5DKF",
+      "note": "",
+      "createdAt": "2026-06-08T06:04:50.406Z"
+    },
+    {
+      "id": "log_mq4u3cgc_16b9303b",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T06:32:40.141Z"
+    },
+    {
+      "id": "log_mq4usfuy_99917b69",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T06:52:10.954Z"
+    },
+    {
+      "id": "log_mq4v2xx7_430deb31",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T07:00:20.923Z"
+    },
+    {
+      "id": "log_mq59d4yp_13e13f6e",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T13:40:11.233Z"
+    },
+    {
+      "id": "log_mq59lwh4_bef90a58",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T13:47:00.136Z"
+    },
+    {
+      "id": "log_mq5a07ry_b5ddec02",
+      "type": "client_login",
+      "label": "Login",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "",
+      "note": "",
+      "createdAt": "2026-06-08T13:58:07.967Z"
+    },
+    {
+      "id": "log_mq5aczjf_fdfe5de2",
+      "type": "device_register",
+      "label": "Register device",
+      "actor": "",
+      "username": "admin",
+      "role": "admin",
+      "deviceId": "JRTSJB9XFUPZT4KN",
+      "note": "",
+      "createdAt": "2026-06-08T14:08:03.819Z"
+    }
+  ]
+}

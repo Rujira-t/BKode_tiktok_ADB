@@ -1,0 +1,54 @@
+{
+  "name": "tiktokbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "dev": "chcp 65001 > nul && electron .",
+    "start": "chcp 65001 > nul && electron .",
+    "obfuscate": "javascript-obfuscator main.js --output main.js && javascript-obfuscator preload.js --output preload.js && javascript-obfuscator server.js --output server.js",
+    "build-secure": "npm run obfuscate && electron-builder",
+    "dist": "electron-builder",
+    "appium:driver:install": "npx appium driver install uiautomator2",
+    "appium:driver:list": "npx appium driver list --installed",
+    "appium:test": "npx appium --address 127.0.0.1 --port 4723 --base-path /"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "appium": "^3.5.0",
+    "appium-uiautomator2-driver": "^7.5.2",
+    "electron": "^40.6.0",
+    "electron-builder": "^24.13.3"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "chalk": "^5.6.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "node-fetch": "^3.3.2",
+    "webdriverio": "^9.27.1"
+  },
+  "build": {
+    "appId": "com.tiktok.bot",
+    "productName": "TikTokBot",
+    "files": [
+      "**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "tools",
+        "to": "tools"
+      },
+      {
+        "from": "assets/post",
+        "to": "assets/post"
+      }
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

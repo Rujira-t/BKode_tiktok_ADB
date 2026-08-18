@@ -1,0 +1,5 @@
+Legacy flow backup cleared.
+
+The active flow files now keep only clean step skeletons. Add new UI2/Appium/ADB
+actions directly to the named steps in each flow file when fresh positions or
+selectors are available.

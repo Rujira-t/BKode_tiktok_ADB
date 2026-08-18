@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "createdAt": "2026-05-23T06:59:10.061Z",
+  "users": [
+    {
+      "id": "admin",
+      "username": "admin",
+      "displayName": "FlowBlue Admin",
+      "role": "admin",
+      "active": true,
+      "password": {
+        "salt": "2adf2ec1d5a4d316d83f6ea91a363fe9",
+        "hash": "b655022fd7da66368c67064c630a6ade14f0ab8a20e643e42896a54dacd01372",
+        "algorithm": "pbkdf2-sha256",
+        "iterations": 120000
+      },
+      "createdAt": "2026-05-23T06:59:10.085Z",
+      "updatedAt": "2026-05-23T06:59:10.085Z",
+      "lastLoginAt": "2026-05-23T10:08:32.037Z"
+    }
+  ]
+}

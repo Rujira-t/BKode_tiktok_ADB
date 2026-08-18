@@ -1,0 +1,226 @@
+{
+  "version": 2,
+  "updatedAt": "2026-08-18T14:26:51.444Z",
+  "devices": {
+    "IRL7XCKRQKAU7DVS": {
+      "udid": "IRL7XCKRQKAU7DVS",
+      "slot": 0,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4723,
+      "systemPort": 8200,
+      "mjpegPort": 7810,
+      "updatedAt": "2026-06-06T05:14:29.295Z"
+    },
+    "SGJZY959MZ656HSG": {
+      "udid": "SGJZY959MZ656HSG",
+      "slot": 1,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4724,
+      "systemPort": 8201,
+      "mjpegPort": 7811,
+      "updatedAt": "2026-06-05T02:20:55.818Z"
+    },
+    "LBOFLV99GYWWYH8D": {
+      "udid": "LBOFLV99GYWWYH8D",
+      "slot": 2,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4725,
+      "systemPort": 8202,
+      "mjpegPort": 7812,
+      "updatedAt": "2026-06-05T23:59:51.324Z"
+    },
+    "5TM7KNPFHIJZ5TFQ": {
+      "udid": "5TM7KNPFHIJZ5TFQ",
+      "slot": 3,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4726,
+      "systemPort": 8203,
+      "mjpegPort": 7813,
+      "updatedAt": "2026-06-05T22:50:07.645Z"
+    },
+    "UCX8PFSCIFIN7LIF": {
+      "udid": "UCX8PFSCIFIN7LIF",
+      "slot": 4,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4727,
+      "systemPort": 8204,
+      "mjpegPort": 7814,
+      "updatedAt": "2026-06-05T23:38:10.731Z"
+    },
+    "X485SWXCR4YXO76T": {
+      "udid": "X485SWXCR4YXO76T",
+      "slot": 5,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4728,
+      "systemPort": 8205,
+      "mjpegPort": 7815,
+      "updatedAt": "2026-06-06T04:21:20.767Z"
+    },
+    "OFTGPV6LIVWSYDJJ": {
+      "udid": "OFTGPV6LIVWSYDJJ",
+      "slot": 6,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4729,
+      "systemPort": 8206,
+      "mjpegPort": 7816,
+      "updatedAt": "2026-06-05T10:29:53.416Z"
+    },
+    "MZFQPNBUMBQOY9SK": {
+      "udid": "MZFQPNBUMBQOY9SK",
+      "slot": 7,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4730,
+      "systemPort": 8207,
+      "mjpegPort": 7817,
+      "updatedAt": "2026-06-05T23:40:12.614Z"
+    },
+    "CUA6JJWS45INLB4P": {
+      "udid": "CUA6JJWS45INLB4P",
+      "slot": 8,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4731,
+      "systemPort": 8208,
+      "mjpegPort": 7818,
+      "updatedAt": "2026-06-08T05:12:15.097Z"
+    },
+    "WKFQSC49HAIVQ885": {
+      "udid": "WKFQSC49HAIVQ885",
+      "slot": 9,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4732,
+      "systemPort": 8209,
+      "mjpegPort": 7819,
+      "updatedAt": "2026-06-05T23:11:57.824Z"
+    },
+    "CYEMOVHUGM997LTK": {
+      "udid": "CYEMOVHUGM997LTK",
+      "slot": 10,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4733,
+      "systemPort": 8210,
+      "mjpegPort": 7820,
+      "updatedAt": "2026-06-05T23:19:51.434Z"
+    },
+    "RS9TJRH6DAA6ZLKB": {
+      "udid": "RS9TJRH6DAA6ZLKB",
+      "slot": 11,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4734,
+      "systemPort": 8211,
+      "mjpegPort": 7821,
+      "updatedAt": "2026-06-05T10:27:52.264Z"
+    },
+    "6X55OFQWHAPVZL6D": {
+      "udid": "6X55OFQWHAPVZL6D",
+      "slot": 12,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4735,
+      "systemPort": 8212,
+      "mjpegPort": 7822,
+      "updatedAt": "2026-06-06T09:11:42.425Z"
+    },
+    "6X85BMKZSWLRNZ4L": {
+      "udid": "6X85BMKZSWLRNZ4L",
+      "slot": 13,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4736,
+      "systemPort": 8213,
+      "mjpegPort": 7823,
+      "updatedAt": "2026-06-06T07:00:08.362Z"
+    },
+    "PZNBXKOBEUWWPZVO": {
+      "udid": "PZNBXKOBEUWWPZVO",
+      "slot": 14,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4737,
+      "systemPort": 8214,
+      "mjpegPort": 7824,
+      "updatedAt": "2026-06-06T07:05:29.362Z"
+    },
+    "WSINQ4TKORH6E6WW": {
+      "udid": "WSINQ4TKORH6E6WW",
+      "slot": 15,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4738,
+      "systemPort": 8215,
+      "mjpegPort": 7825,
+      "updatedAt": "2026-06-06T02:56:20.499Z"
+    },
+    "99OVVG5TTSVG5DKF": {
+      "udid": "99OVVG5TTSVG5DKF",
+      "slot": 16,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4739,
+      "systemPort": 8216,
+      "mjpegPort": 7826,
+      "updatedAt": "2026-06-09T00:02:04.977Z"
+    },
+    "YPZ5L7NZQCDQIZQK": {
+      "udid": "YPZ5L7NZQCDQIZQK",
+      "slot": 17,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4740,
+      "systemPort": 8217,
+      "mjpegPort": 7827,
+      "updatedAt": "2026-06-06T07:16:01.785Z"
+    },
+    "9888da354433304e54": {
+      "udid": "9888da354433304e54",
+      "slot": 18,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4741,
+      "systemPort": 8218,
+      "mjpegPort": 7828,
+      "updatedAt": "2026-06-08T07:02:50.319Z"
+    },
+    "988914483746464651": {
+      "udid": "988914483746464651",
+      "slot": 19,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4742,
+      "systemPort": 8219,
+      "mjpegPort": 7829,
+      "updatedAt": "2026-06-08T02:27:49.486Z"
+    },
+    "JRTSJB9XFUPZT4KN": {
+      "udid": "JRTSJB9XFUPZT4KN",
+      "slot": 20,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4743,
+      "systemPort": 8220,
+      "mjpegPort": 7830,
+      "updatedAt": "2026-06-08T14:19:40.446Z"
+    },
+    "SSDMVGPNBUSWXGO7": {
+      "udid": "SSDMVGPNBUSWXGO7",
+      "slot": 21,
+      "host": "127.0.0.1",
+      "path": "/",
+      "appiumPort": 4744,
+      "systemPort": 8221,
+      "mjpegPort": 7831,
+      "updatedAt": "2026-08-18T14:26:51.428Z"
+    }
+  }
+}

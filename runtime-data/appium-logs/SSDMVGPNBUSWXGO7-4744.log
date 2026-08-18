@@ -1,0 +1,251 @@
+node:internal/modules/cjs/loader:1517
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module './ours/primordials'
+Require stack:
+- C:\BKode\Commit_App\node_modules\@appium\support\node_modules\readable-stream\lib\stream.js
+- C:\BKode\Commit_App\node_modules\@appium\support\node_modules\readable-stream\lib\ours\index.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.require (node:internal/modules/cjs/loader:1617:12)
+    at require (node:internal/modules/helpers:153:16)
+    at Object.<anonymous> (C:\BKode\Commit_App\node_modules\@appium\support\node_modules\readable-stream\lib\stream.js:30:60)
+    at Module._compile (node:internal/modules/cjs/loader:1872:14)
+    at Object..js (node:internal/modules/cjs/loader:2003:10)
+    at Module.load (node:internal/modules/cjs/loader:1594:32)
+    at Module._load (node:internal/modules/cjs/loader:1396:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.require (node:internal/modules/cjs/loader:1617:12)
+    at require (node:internal/modules/helpers:153:16) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\BKode\\Commit_App\\node_modules\\@appium\\support\\node_modules\\readable-stream\\lib\\stream.js',
+    'C:\\BKode\\Commit_App\\node_modules\\@appium\\support\\node_modules\\readable-stream\\lib\\ours\\index.js'
+  ]
+}
+
+Node.js v24.19.0
+
+[EXIT] code=1 signal=null
+node:internal/modules/cjs/loader:1517
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module './ours/primordials'
+Require stack:
+- C:\BKode\Commit_App\node_modules\@appium\support\node_modules\readable-stream\lib\stream.js
+- C:\BKode\Commit_App\node_modules\@appium\support\node_modules\readable-stream\lib\ours\index.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.require (node:internal/modules/cjs/loader:1617:12)
+    at require (node:internal/modules/helpers:153:16)
+    at Object.<anonymous> (C:\BKode\Commit_App\node_modules\@appium\support\node_modules\readable-stream\lib\stream.js:30:60)
+    at Module._compile (node:internal/modules/cjs/loader:1872:14)
+    at Object..js (node:internal/modules/cjs/loader:2003:10)
+    at Module.load (node:internal/modules/cjs/loader:1594:32)
+    at Module._load (node:internal/modules/cjs/loader:1396:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.require (node:internal/modules/cjs/loader:1617:12)
+    at require (node:internal/modules/helpers:153:16) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\BKode\\Commit_App\\node_modules\\@appium\\support\\node_modules\\readable-stream\\lib\\stream.js',
+    'C:\\BKode\\Commit_App\\node_modules\\@appium\\support\\node_modules\\readable-stream\\lib\\ours\\index.js'
+  ]
+}
+
+Node.js v24.19.0
+
+[EXIT] code=1 signal=null
+node:internal/modules/cjs/loader:1517
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module './ours/primordials'
+Require stack:
+- C:\BKode\Commit_App\node_modules\@appium\support\node_modules\readable-stream\lib\stream.js
+- C:\BKode\Commit_App\node_modules\@appium\support\node_modules\readable-stream\lib\ours\index.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1517:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1071:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1095:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1122:12)
+    at Module._load (node:internal/modules/cjs/loader:1294:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.require (node:internal/modules/cjs/loader:1617:12)
+    at require (node:internal/modules/helpers:153:16)
+    at Object.<anonymous> (C:\BKode\Commit_App\node_modules\@appium\support\node_modules\readable-stream\lib\stream.js:30:60)
+    at Module._compile (node:internal/modules/cjs/loader:1872:14)
+    at Object..js (node:internal/modules/cjs/loader:2003:10)
+    at Module.load (node:internal/modules/cjs/loader:1594:32)
+    at Module._load (node:internal/modules/cjs/loader:1396:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.require (node:internal/modules/cjs/loader:1617:12)
+    at require (node:internal/modules/helpers:153:16) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\BKode\\Commit_App\\node_modules\\@appium\\support\\node_modules\\readable-stream\\lib\\stream.js',
+    'C:\\BKode\\Commit_App\\node_modules\\@appium\\support\\node_modules\\readable-stream\\lib\\ours\\index.js'
+  ]
+}
+
+Node.js v24.19.0
+
+[EXIT] code=1 signal=null
+dbug Appium Creating hash file directory: C:\BKode\Commit_App\node_modules\.cache\appium
+[Appium] Welcome to Appium v3.5.0
+[Appium] Non-default server args:
+[Appium] { address: '127.0.0.1', basePath: '/', logNoColors: true, port: 4744 }
+[Appium] The autodetected Appium home path: C:\BKode\Commit_App
+[Appium] Attempting to load driver uiautomator2...
+[Appium] Requiring driver at C:\BKode\Commit_App\node_modules\appium-uiautomator2-driver\build\lib\index.js
+[Appium] AndroidUiautomator2Driver has been successfully loaded in 0.711s
+[Appium] Appium REST http interface listener started on http://127.0.0.1:4744
+[Appium] Available drivers:
+[Appium]   - uiautomator2@7.5.2 (automationName 'UiAutomator2')
+[Appium] No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+[HTTP] --> GET /status 
+[AppiumDriver@d865] Calling AppiumDriver.getStatus() with args: []
+[AppiumDriver@d865] Responding to client with driver.getStatus() result: {"ready":true,"message":"The server is ready to accept new connections","build":{"version":"3.5.0"}}
+[HTTP] <-- GET /status 200 3 ms - 110
+[HTTP] --> POST /session {"capabilities":{"alwaysMatch":{"platformName":"Android","appium:automationName":"UiAutomator2","appium:udid":"SSDMVGPNBUSWXGO7","appium:deviceName":"SSDMVGPNBUSWXGO7","appium:noReset":true,"appium:fullReset":false,"appium:dontStopAppOnReset":true,"appium:newCommandTimeout":900,"appium:systemPort":8221,"appium:mjpegServerPort":7831,"appium:ignoreHiddenApiPolicyError":true,"appium:adbExecTimeout":180000,"appium:uiautomator2ServerInstallTimeout":180000,"appium:uiautomator2ServerLaunchTimeout":180000,"appium:uiautomator2ServerReadTimeout":180000},"firstMatch":[{}]}}
+[AppiumDriver@d865] Calling AppiumDriver.createSession() with args: [{"alwaysMatch":{"platformName":"Android","appium:automationName":"UiAutomator2","appium:udid":"SSDMVGPNBUSWXGO7","appium:deviceName":"SSDMVGPNBUSWXGO7","appium:noReset":true,"appium:fullReset":false,"appium:dontStopAppOnReset":true,"appium:newCommandTimeout":900,"appium:systemPort":8221,"appium:mjpegServerPort":7831,"appium:ignoreHiddenApiPolicyError":true,"appium:adbExecTimeout":180000,"appium:uiautomator2ServerInstallTimeout":180000,"appium:uiautomator2ServerLaunchTimeout":180000,"appium:uiautomator2ServerReadTimeout":180000},"firstMatch":[{}]},{"alwaysMatch":{"platformName":"Android","appium:automationName":"UiAutomator2","appium:udid":"SSDMVGPNBUSWXGO7","appium:deviceName":"SSDMVGPNBUSWXGO7","appium:noReset":true,"appium:fullReset":false,"appium:dontStopAppOnReset":true,"appium:newCommandTimeout":900,"appium:systemPort":8221,"appium:mjpegServerPort":7831,"appium:ignoreHiddenApiPolicyError":true,"appium:adbExecTimeout":180000,"appium:uiautomator2ServerInstallTimeout":180000,"appium:uiautomator2ServerLaun…
+[AppiumDriver@d865] Event 'newSessionRequested' logged at 1787063213955 (21:26:53 GMT+0700 (Indochina Time))
+[Appium] Attempting to find matching driver for automationName 'UiAutomator2' and platformName 'Android'
+[Appium] The 'uiautomator2' driver was installed and matched caps.
+[Appium] Will require it at C:\BKode\Commit_App\node_modules\appium-uiautomator2-driver
+[Appium] Requiring driver at C:\BKode\Commit_App\node_modules\appium-uiautomator2-driver\build\lib\index.js
+[AppiumDriver@d865] Appium v3.5.0 creating new AndroidUiautomator2Driver (v7.5.2) session
+[AppiumDriver@d865] Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[AppiumDriver@d865] Appium's BaseDriver version is 10.6.0
+[AppiumDriver@d865] AndroidUiautomator2Driver's BaseDriver version is 10.6.0
+[AndroidUiautomator2Driver@f6b9] 
+[AndroidUiautomator2Driver@f6b9] Creating session with W3C capabilities: {
+  "alwaysMatch": {
+    "platformName": "Android",
+    "appium:automationName": "UiAutomator2",
+    "appium:udid": "SSDMVGPNBUSWXGO7",
+    "appium:deviceName": "SSDMVGPNBUSWXGO7",
+    "appium:noReset": true,
+    "appium:fullReset": false,
+    "appium:dontStopAppOnReset": true,
+    "appium:newCommandTimeout": 900,
+    "appium:systemPort": 8221,
+    "appium:mjpegServerPort": 7831,
+    "appium:ignoreHiddenApiPolicyError": true,
+    "appium:adbExecTimeout": 180000,
+    "appium:uiautomator2ServerInstallTimeout": 180000,
+    "appium:uiautomator2ServerLaunchTimeout": 180000,
+    "appium:uiautomator2ServerReadTimeout": 180000
+  },
+  "firstMatch": [
+    {}
+  ]
+}
+[13643176][AndroidUiautomator2Driver@f6b9] Session created with session id: 13643176-b386-4361-b29d-4c75cfc3e44a
+[13643176][ADB] Found 2 'build-tools' folders under 'C:\Users\user\AppData\Local\Android\Sdk' (newest first):
+[13643176][ADB]     C:\Users\user\AppData\Local\Android\Sdk\build-tools\36.0.0
+[13643176][ADB]     C:\Users\user\AppData\Local\Android\Sdk\build-tools\35.0.0
+[13643176][ADB] Using 'adb.exe' from 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 start-server'
+[13643176][AndroidUiautomator2Driver@f6b9] Retrieving device list
+[13643176][ADB] Trying to find connected Android devices
+[13643176][ADB] Getting connected devices
+[13643176][ADB] Connected devices: [{"udid":"SSDMVGPNBUSWXGO7","state":"device"}]
+[13643176][AndroidUiautomator2Driver@f6b9] Using device: SSDMVGPNBUSWXGO7
+[13643176][ADB] Using 'adb.exe' from 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 start-server'
+[13643176][ADB] Setting device id to SSDMVGPNBUSWXGO7
+[13643176][AndroidUiautomator2Driver@f6b9] Neither 'app' nor 'appPackage' was set. Starting UiAutomator2 without the target application
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell getprop ro.build.version.sdk'
+[13643176][ADB] Current device property 'ro.build.version.sdk': 33
+[13643176][ADB] Getting device platform version
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell getprop ro.build.version.release'
+[13643176][ADB] Current device property 'ro.build.version.release': 13
+[13643176][ADB] Device API level: 33
+[13643176][AndroidUiautomator2Driver@f6b9] Relaxing hidden api policy
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell 'settings put global hidden_api_policy_pre_p_apps 1;settings put global hidden_api_policy_p_apps 1;settings put global hidden_api_policy 1''
+[13643176][AndroidUiautomator2Driver@f6b9] Pushing settings apk to the device...
+[13643176][ADB] Getting package info for 'io.appium.settings'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell dumpsys package io.appium.settings'
+[13643176][ADB] Using 'aapt2.exe' from 'C:\Users\user\AppData\Local\Android\Sdk\build-tools\36.0.0\aapt2.exe'
+[13643176][ADB] Reading package manifest: ''C:\Users\user\AppData\Local\Android\Sdk\build-tools\36.0.0\aapt2.exe' dump badging 'C:\BKode\Commit_App\node_modules\appium-uiautomator2-driver\node_modules\io.appium.settings\apks\settings_apk-debug.apk''
+[13643176][ADB] The version code of the installed 'io.appium.settings' is greater than the application version code (187 > 173)
+[13643176][ADB] There is no need to downgrade 'io.appium.settings'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell dumpsys activity services io.appium.settings'
+[13643176][AndroidUiautomator2Driver@f6b9] io.appium.settings is already running. There is no need to reset its permissions.
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell appops set io.appium.settings android:mock_location allow'
+[13643176][Logcat] Starting logs capture with command: 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s SSDMVGPNBUSWXGO7 logcat -v threadtime
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell "[ -e '/data/local/tmp/mock_apps.json' ] && echo __PASS__"'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell cat /data/local/tmp/mock_apps.json'
+[13643176][AndroidUiautomator2Driver@f6b9] Forwarding UiAutomator2 Server port 6790 to local port 8221
+[13643176][AndroidUiautomator2Driver@f6b9] MJPEG broadcasting requested, forwarding MJPEG server port 7810 to local port 7831
+[13643176][ADB] Forwarding system: 7831 to device: 7810
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 forward tcp:7831 tcp:7810'
+[13643176][ADB] Forwarding system: 8221 to device: 6790
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 forward tcp:8221 tcp:6790'
+[13643176][AndroidUiautomator2Driver@f6b9] UIA2Proxy options: {"scheme":"http","server":"127.0.0.1","port":8221,"base":"","reqBasePath":"","sessionId":null,"timeout":180000,"keepAlive":true}
+[13643176][ADB] Getting package info for 'io.appium.uiautomator2.server'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell dumpsys package io.appium.uiautomator2.server'
+[13643176][ADB] Getting install status for io.appium.uiautomator2.server.test
+[13643176][AndroidUiautomator2Driver@f6b9] No app capability. Assuming it is already on the device
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell cmd package list packages --show-versioncode'
+[13643176][ADB] 'io.appium.uiautomator2.server.test' is installed
+[13643176][ADB] Reading package manifest: ''C:\Users\user\AppData\Local\Android\Sdk\build-tools\36.0.0\aapt2.exe' dump badging 'C:\BKode\Commit_App\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v10.2.1.apk''
+[13643176][ADB] The version code of the installed 'io.appium.uiautomator2.server' is greater than the application version code (269 > 260)
+[13643176][AndroidUiautomator2Driver@f6b9] Server packages status: [{"installState":"newerVersionInstalled","appPath":"C:\\BKode\\Commit_App\\node_modules\\appium-uiautomator2-driver\\node_modules\\appium-uiautomator2-server\\apks\\appium-uiautomator2-server-v10.2.1.apk","appId":"io.appium.uiautomator2.server"},{"installState":"sameVersionInstalled","appPath":"C:\\BKode\\Commit_App\\node_modules\\appium-uiautomator2-driver\\node_modules\\appium-uiautomator2-server\\apks\\appium-uiautomator2-server-debug-androidTest.apk","appId":"io.appium.uiautomator2.server.test"}]
+[13643176][AndroidUiautomator2Driver@f6b9] Server packages are going to be (re)installed
+[13643176][AndroidUiautomator2Driver@f6b9] Full packages reinstall is going to be performed
+[13643176][ADB] Uninstalling io.appium.uiautomator2.server
+[13643176][ADB] Getting install status for io.appium.uiautomator2.server
+[13643176][ADB] Uninstalling io.appium.uiautomator2.server.test
+[13643176][ADB] Getting install status for io.appium.uiautomator2.server.test
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell cmd package list packages --show-versioncode'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell cmd package list packages --show-versioncode'
+[13643176][ADB] 'io.appium.uiautomator2.server' is installed
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell am force-stop io.appium.uiautomator2.server'
+[13643176][ADB] 'io.appium.uiautomator2.server.test' is installed
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell am force-stop io.appium.uiautomator2.server.test'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 uninstall io.appium.uiautomator2.server'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 uninstall io.appium.uiautomator2.server.test'
+[13643176][ADB] 'adb uninstall io.appium.uiautomator2.server' command output: Success
+[13643176][ADB] io.appium.uiautomator2.server was successfully uninstalled
+[13643176][ADB] 'adb uninstall io.appium.uiautomator2.server.test' command output: Success
+[13643176][ADB] io.appium.uiautomator2.server.test was successfully uninstalled
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 version'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 features'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 install -r --no-incremental C:\BKode\Commit_App\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v10.2.1.apk'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 install -r --no-incremental C:\BKode\Commit_App\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+[HTTP] <-- POST /session - - ms - -
+[13643176][AndroidUiautomator2Driver@f6b9] Deleting UiAutomator2 session
+[13643176][AndroidUiautomator2Driver@f6b9] Deleting UiAutomator2 server session
+[13643176][AndroidUiautomator2Driver@f6b9] Did not get the confirmation of UiAutomator2 server session deletion. Original error: Session ID is not set, but saw a URL that requires it (/)
+[13643176][ADB] Getting IDs of all 'io.appium.uiautomator2.server' processes
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell ps --help'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell ps -A'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell am force-stop io.appium.uiautomator2.server'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell am force-stop io.appium.uiautomator2.server.test'
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell dumpsys activity services io.appium.settings/.recorder.RecorderService'
+[13643176][ADB] Removing forwarded port socket connection: 8221 
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 forward --remove tcp:8221'
+[13643176][ADB] Removing forwarded port socket connection: 7831 
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 forward --remove tcp:7831'
+[13643176][AndroidUiautomator2Driver@f6b9] Restoring hidden api policy to the device default configuration
+[13643176][ADB] Running 'C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s SSDMVGPNBUSWXGO7 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy''
+[13643176][Logcat] Stopping logcat capture
+[13643176][AppiumDriver@d865] Event 'newSessionStarted' logged at 1787063246657 (21:27:26 GMT+0700 (Indochina Time))
+[13643176][AppiumDriver@d865] Encountered internal error running command: Error: Error executing adbExec. Original error: 'Command ''C:\Users\user\AppData\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s SSDMVGPNBUSWXGO7 install -r --no-incremental 'C:\BKode\Commit_App\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'' exited with code 1'; Command output: adb.exe: failed to install C:\BKode\Commit_App\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk: Failure [INSTALL_FAILED_USER_RESTRICTED: Install canceled by user]
+
+
+    at ChildProcess.<anonymous> (C:\BKode\Commit_App\node_modules\appium-uiautomator2-driver\node_modules\teen_process\build\lib\exec.js:116:43)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1141:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5)

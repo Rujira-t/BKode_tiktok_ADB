@@ -1,0 +1,836 @@
+{
+  "devices": {
+    "5TM7KNPFHIJZ5TFQ": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T12:42",
+        "2026-06-06T12:00",
+        "2026-06-06T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "18.mp4",
+        "19.mp4",
+        "22.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "CUA6JJWS45INLB4P": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T10:58"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "14.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "CYEMOVHUGM997LTK": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T11:18",
+        "2026-06-06T12:00",
+        "2026-06-06T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "15.mp4",
+        "16.mp4",
+        "17.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "IRL7XCKRQKAU7DVS": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T12:42",
+        "2026-06-06T12:00",
+        "2026-06-06T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "18.mp4",
+        "19.mp4",
+        "22.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "LBOFLV99GYWWYH8D": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T12:42",
+        "2026-06-06T12:00",
+        "2026-06-06T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "18.mp4",
+        "19.mp4",
+        "22.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "MZFQPNBUMBQOY9SK": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T12:42",
+        "2026-06-06T12:00",
+        "2026-06-06T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "18.mp4",
+        "19.mp4",
+        "22.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "OFTGPV6LIVWSYDJJ": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T08:00",
+        "2026-06-05T13:02",
+        "2026-06-05T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "15.mp4",
+        "16.mp4",
+        "17.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "RS9TJRH6DAA6ZLKB": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T08:00",
+        "2026-06-05T13:02",
+        "2026-06-05T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "15.mp4",
+        "16.mp4",
+        "17.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "SGJZY959MZ656HSG": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T11:18",
+        "2026-06-06T12:00",
+        "2026-06-06T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "15.mp4",
+        "16.mp4",
+        "17.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "UCX8PFSCIFIN7LIF": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T12:42",
+        "2026-06-06T12:00",
+        "2026-06-06T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "18.mp4",
+        "19.mp4",
+        "22.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "WKFQSC49HAIVQ885": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T12:42",
+        "2026-06-06T12:00",
+        "2026-06-06T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "18.mp4",
+        "19.mp4",
+        "22.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "X485SWXCR4YXO76T": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T12:42",
+        "2026-06-06T12:00",
+        "2026-06-06T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "18.mp4",
+        "19.mp4",
+        "22.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "YPZ5L7NZQCDQIZQK": {
+      "enabled": true,
+      "times": [
+        "2026-06-07T08:00",
+        "2026-06-07T12:00",
+        "2026-06-06T16:10"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "11.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "6X55OFQWHAPVZL6D": {
+      "enabled": true,
+      "times": [
+        "2026-06-07T08:00",
+        "2026-06-07T12:00",
+        "2026-06-06T16:10"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "11.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "6X85BMKZSWLRNZ4L": {
+      "enabled": true,
+      "times": [
+        "2026-06-07T08:00",
+        "2026-06-07T12:00",
+        "2026-06-06T16:10"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "11.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "99OVVG5TTSVG5DKF": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T21:17"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "ที่แขวนสายหัวแม่มือ ตัวจัดระเบียบสายสร้างสรรค์ น่ารัก ที่เก็บสายข้อมูล ตัวยึดสายแบบไม่มีรอย เจาะฟรี ติดด้วยกาว แขวน ไม่ต.mp4",
+        "กางเกงยีนส์สีฟ้าวินเทจ กางเกงยีนส์เอวสูง กางเกงขากระบอก สไตล์เกาหลีแนววินเทจ Jeans FOR WOMEN กางเกงขากว้างทรงตรง ทรงหลวม.mp4"
+      ],
+      "manualOrderLimit": 2,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "IFHAT8Y5IRVGPV99": {
+      "enabled": true,
+      "times": [
+        "2026-06-07T08:00",
+        "2026-06-07T12:00",
+        "2026-06-06T16:10"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "11.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "KRUWKJ59TKZPSOSW": {
+      "enabled": true,
+      "times": [
+        "2026-06-07T08:00",
+        "2026-06-07T12:00",
+        "2026-06-06T16:10"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "11.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "PZNBXKOBEUWWPZVO": {
+      "enabled": true,
+      "times": [
+        "2026-06-07T08:00",
+        "2026-06-07T12:00",
+        "2026-06-06T16:10"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "11.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "S85DZPEEAAT8OVRW": {
+      "enabled": true,
+      "times": [
+        "2026-06-07T08:00",
+        "2026-06-07T12:00",
+        "2026-06-06T16:10"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "11.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "VGKF7XRKPNKRYPPF": {
+      "enabled": true,
+      "times": [
+        "2026-06-06T09:33",
+        "2026-06-06T12:00",
+        "2026-06-06T16:00"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "11.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "VGPBAI4XXCLRNRUG": {
+      "enabled": true,
+      "times": [
+        "2026-06-07T08:00",
+        "2026-06-07T12:00",
+        "2026-06-06T16:10"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "11.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "WSINQ4TKORH6E6WW": {
+      "enabled": true,
+      "times": [
+        "2026-06-07T08:00",
+        "2026-06-07T12:00",
+        "2026-06-06T16:10"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "1.mp4",
+        "10.mp4",
+        "11.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "9888da354433304e54": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "988914483746464651": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "988954304242524158": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "98895a354345495357": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "98899532384a525550": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "98899a314c52354856": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "98899a325937324849": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "98899a345a51374a36": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "98899a42463041394d": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "9889d6424a4d584c31": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "9889db305258584e4f": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "9889db344347315455": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "9889db355130523730": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "9889db424e594f4b56": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "9889db434c47433938": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "988a1641464f4c434a": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "988b1c333035364132": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "988b51394b43355256": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "988c1234493632394b": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "988d91364649455537": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T14:01"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "22.mp4",
+        "7.mp4",
+        "12.mp4"
+      ],
+      "manualOrderLimit": 3,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    },
+    "JRTSJB9XFUPZT4KN": {
+      "enabled": true,
+      "times": [
+        "2026-06-08T21:17"
+      ],
+      "mediaType": "auto",
+      "captionText": "#fyp\n#เสียสละเพื่อเรา\n#วนลูปความเสียสละ\n#ข้อคิดชีวิต\n#แรงบันดาลใจ",
+      "selectionMode": "manual_order",
+      "selectedMediaOrder": [
+        "ที่แขวนสายหัวแม่มือ ตัวจัดระเบียบสายสร้างสรรค์ น่ารัก ที่เก็บสายข้อมูล ตัวยึดสายแบบไม่มีรอย เจาะฟรี ติดด้วยกาว แขวน ไม่ต.mp4",
+        "กางเกงยีนส์สีฟ้าวินเทจ กางเกงยีนส์เอวสูง กางเกงขากระบอก สไตล์เกาหลีแนววินเทจ Jeans FOR WOMEN กางเกงขากว้างทรงตรง ทรงหลวม.mp4"
+      ],
+      "manualOrderLimit": 2,
+      "stopWhenManualOrderDone": true,
+      "returnToNormalLoop": true,
+      "postReturnWaitMs": 180000
+    }
+  }
+}

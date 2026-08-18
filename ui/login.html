@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <title>FlowBlue Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+  <main class="login-page">
+    <section class="login-shell" aria-label="FlowBlue Login">
+      <div class="brand-row">
+        <div class="brand-mark">⚙️</div>
+        <div class="brand-name">FlowBlue</div>
+      </div>
+
+      <div class="login-card">
+        <div class="card-glow"></div>
+
+        <div class="login-head">
+          <div class="pill">🔐 LOGIN</div>
+          <h1>เข้าสู่ระบบ</h1>
+        </div>
+
+        <form id="loginForm" class="login-form" autocomplete="on">
+          <label class="field-label" for="username">User</label>
+          <div class="input-wrap">
+            <span>👤</span>
+            <input id="username" name="username" type="text" placeholder="กรอก user" autocomplete="username" required>
+          </div>
+
+          <label class="field-label" for="password">Password</label>
+          <div class="input-wrap">
+            <span>🔑</span>
+            <input id="password" name="password" type="password" placeholder="กรอก password" autocomplete="current-password" required>
+            <button id="togglePassword" type="button" class="ghost-mini" aria-label="แสดงหรือซ่อนรหัสผ่าน">ดู</button>
+          </div>
+
+          <div id="loginMessage" class="login-message" aria-live="polite"></div>
+
+          <button id="loginBtn" type="submit" class="login-btn">
+            <span>เข้าสู่ระบบ</span>
+            <b>→</b>
+          </button>
+        </form>
+
+        <div class="forgot-row">
+          <span class="forgot-text">ลืมรหัสผ่าน?</span>
+          <a id="lineAdminLink" class="line-admin-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="ติดต่อไลน์แอดมิน">
+            <img class="line-icon" src="/icon/line_icon.jpg" alt="LINE" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <span class="line-fallback" aria-hidden="true">LINE</span>
+            <span class="line-contact-text">ติดต่อแอดมิน</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./login.js"></script>
+</body>
+</html>
