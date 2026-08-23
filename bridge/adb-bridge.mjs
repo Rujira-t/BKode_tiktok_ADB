@@ -424,6 +424,7 @@ const server = http.createServer(async (req, res) => {
         const appBaseUrl = String(body.appBaseUrl || "").replace(/\/$/, "");
         if (!appBaseUrl) throw new Error("appBaseUrl is required so the bridge can fetch Results");
         pushDeviceLog(deviceId, `เริ่มงาน — Post:${cfg.postEnabled ? "เปิด" : "ปิด"} F1:${cfg.runF1 ? "เปิด" : "ปิด"} F2:${cfg.runF2 ? "เปิด" : "ปิด"}`);
+        pushDeviceLog(deviceId, `ตั้งค่า Warmup — F1:${cfg.f1WarmupMinutes} นาที (${cfg.f1MinWatchSeconds}-${cfg.f1MaxWatchSeconds} วิ/คลิป) F2:${cfg.flow2WarmupMinutes} นาที (${cfg.flow2MinWatchSeconds}-${cfg.flow2MaxWatchSeconds} วิ/คลิป)`);
         const { startedAt } = startDeviceRun(deviceId, cfg, {
           selectedMediaOrder: schedule?.selectedMediaOrder || [],
           appBaseUrl,

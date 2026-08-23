@@ -24,6 +24,7 @@ const SETUP_OPEN_SEARCH_ACTION = {
       { description: "ค้นหา", className: "android.widget.ImageView", clickable: true, enabled: true },
       { resourceId: `${TIKTOK_PKG}:id/jro`, clickable: true, enabled: true },
     ] },
+    { type: "tapRatio", x: 0.86, y: 0.058 },
     { type: "tapRatio", x: 0.9222, y: 0.0788 },
   ],
 };
@@ -161,7 +162,7 @@ function pickKeyword(pool) {
 // way at all.
 async function pasteSearchKeyword(deviceId, keyword) {
   if (!keyword) return true;
-  const input = await ui2Find(deviceId, { className: "android.widget.EditText" }, { timeoutMs: 15_000 });
+  const input = await ui2Find(deviceId, { className: "android.widget.EditText" }, { timeoutMs: 5_000 });
   if (input) {
     try {
       await input.click();

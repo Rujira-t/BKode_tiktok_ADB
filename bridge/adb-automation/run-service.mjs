@@ -46,7 +46,7 @@ async function runF1Once(deviceId, cfg, log) {
     const { openTikTok } = await import("./tiktok-app.mjs");
     if (!(await openTikTok(deviceId))) { log("F1: เปิด TikTok ไม่สำเร็จ"); return; }
     if (cfg.f1WarmupMinutes > 0) {
-      await warmupFeed(deviceId, { minutes: cfg.f1WarmupMinutes, minWatchSeconds: cfg.minWatchSeconds, maxWatchSeconds: cfg.maxWatchSeconds, log });
+      await warmupFeed(deviceId, { minutes: cfg.f1WarmupMinutes, minWatchSeconds: cfg.f1MinWatchSeconds, maxWatchSeconds: cfg.f1MaxWatchSeconds, log });
     }
     if (isStopRequested(deviceId)) return;
     const opened = await doSetup(deviceId, cfg, { log });
@@ -67,7 +67,7 @@ async function runF2Once(deviceId, cfg, log) {
     const { openTikTok } = await import("./tiktok-app.mjs");
     if (!(await openTikTok(deviceId))) { log("F2: เปิด TikTok ไม่สำเร็จ"); return; }
     if (cfg.flow2WarmupMinutes > 0) {
-      await warmupFeed(deviceId, { minutes: cfg.flow2WarmupMinutes, minWatchSeconds: cfg.minWatchSeconds, maxWatchSeconds: cfg.maxWatchSeconds, log });
+      await warmupFeed(deviceId, { minutes: cfg.flow2WarmupMinutes, minWatchSeconds: cfg.flow2MinWatchSeconds, maxWatchSeconds: cfg.flow2MaxWatchSeconds, log });
     }
     if (isStopRequested(deviceId)) return;
     await doFlow2(deviceId, cfg, { log });

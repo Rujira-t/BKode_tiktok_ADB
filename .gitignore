@@ -54,3 +54,7 @@ __pycache__/
 
 # local project archives
 /app.zip
+
+# accidentally swept in from a teammate's merge (npm cache blobs, local Android SDK binaries)
+/.npm-cache/
+/tools/

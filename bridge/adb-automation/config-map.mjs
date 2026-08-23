@@ -23,8 +23,8 @@ export function buildAutomationConfig({ settings, captionPoolText, searchPoolTex
     rounds: Math.max(0, Number(settings?.f1Repeat) || 1),
     waitAfterLoopMs: Math.max(0, Number(settings?.f1Cooldown) || 0) * 60_000,
     f1WarmupMinutes: Math.max(0, Number(settings?.f1WarmupFeed) || 0),
-    minWatchSeconds: Math.max(1, Number(settings?.f1MinWatch) || 3),
-    maxWatchSeconds: Math.max(1, Number(settings?.f1MaxWatch) || 7),
+    f1MinWatchSeconds: Math.max(1, Number(settings?.f1MinWatch) || 3),
+    f1MaxWatchSeconds: Math.max(1, Number(settings?.f1MaxWatch) || 7),
     followAfterTapDelayMs: 500,
 
     // F2
@@ -32,6 +32,8 @@ export function buildAutomationConfig({ settings, captionPoolText, searchPoolTex
     flow2Rounds: Math.max(0, Number(settings?.f2Repeat) || 1),
     flow2WaitNextRoundMs: Math.max(0, Number(settings?.f2Cooldown) || 0) * 60_000,
     flow2WarmupMinutes: Math.max(0, Number(settings?.f2WarmupFeed) || 0),
+    flow2MinWatchSeconds: Math.max(1, Number(settings?.f2MinWatch) || 3),
+    flow2MaxWatchSeconds: Math.max(1, Number(settings?.f2MaxWatch) || 7),
     flow2PickVisibleRows: 5,
     flow2ScrollEvery: 5,
     flow2FollowDelayMs: Number(settings?.delayMed) || 800,

@@ -481,19 +481,22 @@ export default function TikTokAdbClient() {
   // Reads THAT device's own saved settings/text pools fresh from localStorage — start()/
   // startAll() may run for a device that isn't the "current" one (whose values live in
   // React state), so this can't just reuse `settings`/`f1Hashtags` etc.
-  function buildRunPayload(serial: string) {
-    const deviceSettings = readDeviceSettings(serial);
+  function buildRunPayload(serial: string, useVisibleValues = false) {
+    const isCurrentDevice = useVisibleValues || serial === currentDeviceSerial;
+    const deviceSettings = isCurrentDevice ? settings : readDeviceSettings(serial);
     return {
       settings: deviceSettings as unknown as Record<string, unknown>,
-      captionPoolText: readDeviceText("caption", serial),
-      searchPoolText: readDeviceText("search", serial),
-      commentPoolText: readDeviceText("comment", serial),
+      captionPoolText: isCurrentDevice ? f1Hashtags : readDeviceText("caption", serial),
+      searchPoolText: isCurrentDevice ? f2Searches : readDeviceText("search", serial),
+      commentPoolText: isCurrentDevice ? postComments : readDeviceText("comment", serial),
     };
   }
 
   async function start(serial: string) {
     try {
-      await runDevice(serial, buildRunPayload(serial));
+      const isSelected = selectedDevices.some((device) => device.serial === serial);
+      if (!isSelected) toggleDevice(serial, true);
+      await runDevice(serial, buildRunPayload(serial, true));
       setRunStates((prev) => ({ ...prev, [serial]: true }));
       pushLog(`เริ่มงาน — ${serial}`);
     } catch (reason) {
