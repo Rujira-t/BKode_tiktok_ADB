@@ -259,11 +259,26 @@ const server = http.createServer(async (req, res) => {
     // `adb`/lists folders for everything else here.
     if (req.method === "GET" && url.pathname === "/pick-folder") {
       try {
+        // ShowDialog() with no owner never reliably comes to the foreground — this PowerShell
+        // process has no window of its own, so Windows' foreground-lock protection can leave
+        // the dialog opening behind the Chrome app window with no visible cue it opened at all
+        // (confirmed live: the page just sat on "กำลังเปิดตัวเลือกโฟลเดอร์..." forever). The
+        // standard fix is a hidden TopMost owner Form — ShowDialog(owner) then inherits real
+        // topmost placement instead of relying on foreground-window rules.
         const script = [
           "Add-Type -AssemblyName System.Windows.Forms",
+          "$owner = New-Object System.Windows.Forms.Form",
+          "$owner.TopMost = $true",
+          "$owner.ShowInTaskbar = $false",
+          "$owner.StartPosition = 'CenterScreen'",
+          "$owner.Size = New-Object System.Drawing.Size(0,0)",
+          "$owner.Show()",
+          "$owner.Activate()",
           "$dialog = New-Object System.Windows.Forms.FolderBrowserDialog",
           "$dialog.Description = 'เลือกโฟลเดอร์วิดีโอ'",
-          "if ($dialog.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { Write-Output $dialog.SelectedPath }",
+          "$result = $dialog.ShowDialog($owner)",
+          "$owner.Dispose()",
+          "if ($result -eq [System.Windows.Forms.DialogResult]::OK) { Write-Output $dialog.SelectedPath }",
         ].join("; ");
         const { stdout } = await execFileAsync(
           "powershell.exe",
