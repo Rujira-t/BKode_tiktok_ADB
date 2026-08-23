@@ -1,12 +1,14 @@
 "use client";
 
-import { useLayoutEffect, useState, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
-  CirclePlus, Clock3, FileText, LayoutDashboard, List,
+  CirclePlus, Clock3, FileText, LayoutDashboard, List, LogOut,
   Mars, Music2, PanelsTopLeft, ScrollText, Settings, SquarePlay,
   TimerReset, UserRound, UsersRound, Venus
 } from "lucide-react";
+import { type AuthUser, getStoredUser, logout as authLogout, verifySession } from "../lib/client/auth";
 import { ExtensionSidebarStatus } from "./extension-sidebar-status";
 import { FlowAccountSidebarStatus } from "./flow-account-sidebar-status";
 import { LogsModal } from "./logs-modal";
@@ -49,10 +51,45 @@ function useMainCanvasFit() {
 export function AppShell({ active, children }: { active: string; children: ReactNode }) {
   const [logsOpen, setLogsOpen] = useState(false);
   const { scale, canvasWidth } = useMainCanvasFit();
+  const router = useRouter();
+  // Starts null to match the server's render exactly (no localStorage there) — avoiding a
+  // hydration mismatch on a hard page load. useLayoutEffect then seeds it from the cached
+  // session synchronously, before the browser paints, so client-side navigation between pages
+  // (each of which remounts AppShell — there's no shared layout persisting it across routes)
+  // never shows a visible blank frame either. The async verify below just confirms/refreshes.
+  const [user, setUser] = useState<AuthUser | null>(null);
+
+  useLayoutEffect(() => {
+    const cached = getStoredUser();
+    if (cached) setUser(cached);
+  }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    verifySession().then((result) => {
+      if (cancelled) return;
+      if (!result) { router.replace("/login"); return; }
+      setUser(result);
+    });
+    return () => { cancelled = true; };
+  }, [router]);
+
+  async function handleLogout() {
+    await authLogout();
+    router.replace("/login");
+  }
+
+  if (!user) return <div className="app-shell-loading" />;
+
   return <div className="app-shell">
     <aside className="sidebar">
       <Link href="/" className="brand" aria-label="Blue Viral Dashboard"><span className="brand-sprite" aria-hidden="true"></span></Link>
       <ThemeToggle />
+      {user && <button type="button" className="user-chip" onClick={handleLogout} title="ออกจากระบบ">
+        <span className="user-chip-avatar"><UserRound size={12} strokeWidth={2} /></span>
+        <span className="user-chip-name">{user.username}</span>
+        <LogOut size={13} strokeWidth={1.8} className="user-chip-logout" />
+      </button>}
       <nav>
         {nav.map((item) => { const Icon = item.icon; return <Link key={item.key} href={item.href} className={`${active === item.key ? "active" : ""} ${item.dividerBefore ? "nav-spacer" : ""}`}><b><Icon size={20} strokeWidth={1.8}/></b><span>{item.label}</span></Link>})}
         <button type="button" onClick={() => setLogsOpen(true)}><b><ScrollText size={20} strokeWidth={1.8}/></b><span>Logs</span></button>

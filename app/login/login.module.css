@@ -1,0 +1,147 @@
+.stage {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ---- left brand panel ---- */
+.brandPanel {
+  width: 42%;
+  min-width: 340px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: linear-gradient(160deg, #0a1830, #1a1040 130%);
+}
+.glowA, .glowB {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.glowA { width: 380px; height: 380px; background: radial-gradient(circle, rgba(25, 167, 255, .35), transparent 70%); top: -100px; left: -100px; }
+.glowB { width: 320px; height: 320px; background: radial-gradient(circle, rgba(165, 108, 255, .32), transparent 70%); bottom: -100px; right: -60px; }
+
+.badge {
+  position: relative;
+  z-index: 1;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--blue), var(--purple));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 30px rgba(8, 103, 247, .35);
+  margin-bottom: 18px;
+}
+.badge svg { width: 30px; height: 30px; margin-left: 3px; }
+.wordmark { position: relative; z-index: 1; font-size: 24px; font-weight: 800; letter-spacing: .4px; color: #fff; }
+.cyan { color: var(--cyan); }
+.tagline {
+  position: relative;
+  z-index: 1;
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: #b9c6dc;
+  text-align: center;
+  max-width: 300px;
+  line-height: 1.6;
+}
+
+/* ---- right form panel ---- */
+.formPanel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.formInner { width: 100%; max-width: 320px; }
+.formTitle { font-size: 20px; font-weight: 700; margin: 0 0 4px; }
+.formSub { margin: 0 0 24px; font-size: 12.5px; color: var(--muted); }
+
+.form { display: flex; flex-direction: column; gap: 14px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-size: 12px; font-weight: 600; color: var(--muted); }
+.inputWrap { position: relative; display: flex; align-items: center; }
+.leading { position: absolute; left: 12px; width: 16px; height: 16px; color: var(--muted); pointer-events: none; }
+.field input {
+  width: 100%;
+  height: 42px;
+  border-radius: 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--panel2);
+  color: var(--text);
+  font: inherit;
+  font-size: 13.5px;
+  padding: 0 14px 0 38px;
+}
+.field input:focus { outline: none; border-color: var(--blue); }
+.field input::placeholder { color: var(--muted); }
+.eyeBtn {
+  position: absolute;
+  right: 6px;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.eyeBtn:hover { color: var(--cyan); }
+.eyeBtn svg { width: 16px; height: 16px; }
+
+.error {
+  font-size: 12px;
+  color: var(--red);
+  background: rgba(255, 45, 45, .08);
+  border: 1px solid rgba(255, 45, 45, .3);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.row { display: flex; align-items: center; justify-content: space-between; font-size: 12px; margin-top: 2px; }
+.remember { display: flex; align-items: center; gap: 7px; color: var(--muted); cursor: pointer; user-select: none; }
+.remember input { width: 14px; height: 14px; accent-color: var(--blue); cursor: pointer; }
+.forgot { color: var(--cyan); font-weight: 600; }
+.forgot:hover { text-decoration: underline; }
+
+.submit {
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid var(--blue);
+  background: linear-gradient(180deg, var(--blue), var(--blue));
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 6px 18px rgba(8, 103, 247, .3);
+  margin-top: 4px;
+}
+.submit:hover { filter: brightness(1.06); }
+.submit:disabled { opacity: .7; cursor: default; }
+.submit svg { width: 16px; height: 16px; }
+.spin { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.footer { margin-top: 22px; text-align: center; font-size: 11px; color: var(--muted); }
+
+@media (max-width: 760px) {
+  .stage { flex-direction: column; }
+  .brandPanel { width: 100%; min-width: 0; padding: 28px 20px; }
+  .formPanel { padding: 24px 20px 40px; }
+}

@@ -383,7 +383,9 @@
   height: calc(4 * 18px + 3 * 4px + 20px);
   overflow-y: auto;
   border-radius: 8px;
-  background: #050f1c;
+  /* Was a hardcoded near-black hex, so it stayed a dark terminal box even in light mode —
+     var(--bg) recesses it below the card's own var(--panel) in both themes instead. */
+  background: var(--bg);
   border: 1px solid var(--line);
   padding: 10px 12px;
   display: flex;
@@ -395,7 +397,7 @@
   font-family: "JetBrains Mono", ui-monospace, Consolas, monospace;
   font-size: 11.5px;
   line-height: 18px;
-  color: #dbe6f5;
+  color: var(--text);
   flex: 0 0 auto;
 }
 

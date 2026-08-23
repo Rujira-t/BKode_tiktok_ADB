@@ -723,7 +723,7 @@ export default function DashboardClient() {
             <span>ระบบสร้างวิดีโอ</span>
             <div className="cp-provider-seg">
               <button type="button" className={autoProvider === "google-flow" ? "on" : ""} onClick={() => setAutoProvider("google-flow")}><GoogleGIcon />Google Flow</button>
-              <button type="button" className={autoProvider === "grok" ? "on" : ""} onClick={() => setAutoProvider("grok")}><GrokLogo />Grok</button>
+              <button type="button" className={autoProvider === "grok" ? "on" : ""} disabled title="Grok ปิดใช้งานชั่วคราว" onClick={() => setAutoProvider("grok")}><GrokLogo />Grok <small>(ปิดชั่วคราว)</small></button>
             </div>
           </div>
           {autoProvider === "google-flow" && <div className="bv2-autoplay-mode">

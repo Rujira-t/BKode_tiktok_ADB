@@ -613,14 +613,14 @@ export default function CreateProjectClient() {
             <label>ระบบหลักสำหรับสร้างวิดีโอ</label>
             <div className="cp-provider-seg">
               <button type="button" className={form.provider === "google-flow" ? "on" : ""} onClick={() => update("provider", "google-flow")}><GoogleGIcon />Google Flow</button>
-              <button type="button" className={form.provider === "grok" ? "on" : ""} onClick={() => update("provider", "grok")}><GrokLogo />Grok</button>
+              <button type="button" className={form.provider === "grok" ? "on" : ""} disabled title="Grok ปิดใช้งานชั่วคราว" onClick={() => update("provider", "grok")}><GrokLogo />Grok <small>(ปิดชั่วคราว)</small></button>
             </div>
           </div>
           {form.provider === "grok" && <div className="cp-field cp-grok-image-provider">
             <label htmlFor="grok-image-provider">แหล่งสร้างภาพเริ่มต้น</label>
             <select id="grok-image-provider" value={form.grokImageProvider} onChange={(event) => update("grokImageProvider", event.target.value as GrokImageProvider)}>
               <option value="google-flow">Google Flow — ฟรี</option>
-              <option value="grok">Grok</option>
+              <option value="grok" disabled>Grok (ปิดชั่วคราว)</option>
             </select>
             <small className="cp-hint">Google Flow สร้างภาพฟรีด้วยโมเดล NARWHAL</small>
           </div>}

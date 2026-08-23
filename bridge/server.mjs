@@ -22,6 +22,7 @@ import { grokSessionCredentials, grokSessionStatus, persistGrokSession } from ".
 import { getPageSettings, overwritePageSettings } from "./page-settings-store.mjs";
 import { deleteCharacterLog, getCharacterLog, overwriteCharacterLog } from "./character-log-store.mjs";
 import { assertPromptApiKeyConfigured, deleteApiKey, getApiKeyStatus, saveApiKeys, testApiKey } from "./api-key-store.mjs";
+import { changePassword as changeAuthPassword, currentUser, destroySession, login as authLogin } from "./auth-store.mjs";
 import {
   addTikTokPostLog,
   deleteTikTokAccount,
@@ -244,6 +245,15 @@ async function body(request) {
     chunks.push(chunk);
   }
   return JSON.parse(Buffer.concat(chunks).toString("utf8") || "{}");
+}
+
+// The web app and this bridge are different origins/ports, so an HttpOnly cookie (what the
+// reference uses) doesn't cross cleanly without extra CORS-credentials plumbing — the client
+// instead holds the session token itself (like it already does for everything else, e.g.
+// device-registry-store.ts's localStorage entries) and sends it as a bearer token.
+function bearerToken(request) {
+  const header = String(request.headers.authorization || "");
+  return header.startsWith("Bearer ") ? header.slice(7).trim() : "";
 }
 
 function extensionUnavailableError() {
@@ -615,7 +625,7 @@ const server = http.createServer(async (request, response) => {
   if (request.method === "OPTIONS") {
     response.writeHead(204, {
       ...(WEB_ORIGINS.has(origin) ? { "Access-Control-Allow-Origin": origin, Vary: "Origin" } : {}),
-      "Access-Control-Allow-Headers": "Content-Type, X-File-Name",
+      "Access-Control-Allow-Headers": "Content-Type, X-File-Name, Authorization",
       "Access-Control-Allow-Methods": "GET,POST,PUT,DELETE,OPTIONS",
     });
     return response.end();
@@ -704,6 +714,39 @@ const server = http.createServer(async (request, response) => {
     try {
       const input = await body(request);
       return json(response, 200, { ok: true, data: await testApiKey(input.provider, input.key) }, origin);
+    } catch (error) {
+      return json(response, 400, { ok: false, error: cleanError(error) }, origin);
+    }
+  }
+
+  // Login/session — ported from BKode_tiktok_ADB's authApi.js/authService.js (see
+  // auth-store.mjs for the PBKDF2/session details this mirrors).
+  if (request.method === "POST" && url.pathname === "/api/auth/login") {
+    if (!WEB_ORIGINS.has(origin)) return json(response, 403, { ok: false, error: "origin is not allowed" }, origin);
+    try {
+      const input = await body(request);
+      const result = await authLogin(input.username ?? input.user, input.password);
+      return json(response, result.ok ? 200 : 401, result, origin);
+    } catch (error) {
+      return json(response, 400, { ok: false, error: cleanError(error) }, origin);
+    }
+  }
+  if (request.method === "POST" && url.pathname === "/api/auth/logout") {
+    if (!WEB_ORIGINS.has(origin)) return json(response, 403, { ok: false, error: "origin is not allowed" }, origin);
+    destroySession(bearerToken(request));
+    return json(response, 200, { ok: true }, origin);
+  }
+  if (request.method === "GET" && url.pathname === "/api/auth/me") {
+    if (!WEB_ORIGINS.has(origin)) return json(response, 403, { ok: false, error: "origin is not allowed" }, origin);
+    const user = currentUser(bearerToken(request));
+    return user ? json(response, 200, { ok: true, user }, origin) : json(response, 401, { ok: false, error: "session expired" }, origin);
+  }
+  if (request.method === "POST" && url.pathname === "/api/auth/change-password") {
+    if (!WEB_ORIGINS.has(origin)) return json(response, 403, { ok: false, error: "origin is not allowed" }, origin);
+    try {
+      const input = await body(request);
+      const result = await changeAuthPassword(bearerToken(request), input.currentPassword, input.newPassword);
+      return json(response, result.ok ? 200 : 400, result, origin);
     } catch (error) {
       return json(response, 400, { ok: false, error: cleanError(error) }, origin);
     }
