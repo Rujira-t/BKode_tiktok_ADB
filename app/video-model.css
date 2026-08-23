@@ -1,0 +1,2 @@
+.provider-buttons button.provider-unavailable{flex-direction:column;gap:3px;padding-bottom:4px;cursor:not-allowed;opacity:.52}
+.provider-buttons button.provider-unavailable small{color:var(--purple);font-size:10px;line-height:1.25;white-space:normal}
