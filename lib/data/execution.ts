@@ -200,6 +200,17 @@ export async function recordQueueEvent(input: Record<string, unknown>) {
     }
     await d1.prepare("UPDATE scenes SET status = ?, updated_at = ? WHERE id = ?")
       .bind(resultStatus, now, sceneId).run();
+    // scene.prompt.generated carries the API-assisted dialogue (media.generatedSpeech) that
+    // project-runner.mjs actually used for the video — previously this was only logged
+    // (recordGenerationLog below) and never written back to scenes.narrative, so the
+    // AI-enhanced script never reached anywhere the user could actually read it (e.g. the
+    // dialogue textareas in create-project-client.tsx, which reads scene.narrative straight
+    // from this table). Writing it here makes API-assisted mode visibly differ from
+    // local-template mode instead of silently discarding the API's output.
+    if (type === "scene.prompt.generated" && metadata.generatedSpeech) {
+      await d1.prepare("UPDATE scenes SET narrative = ?, updated_at = ? WHERE id = ?")
+        .bind(metadata.generatedSpeech, now, sceneId).run();
+    }
   }
 
   // Surfaces "how many scene videos have actually been saved so far" right in the log line,

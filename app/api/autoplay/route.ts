@@ -1,15 +1,21 @@
 import { apiError, apiSuccess, readJsonObject } from "@/app/api/_shared/http";
+import { CINEMATIC_MOODS } from "@/lib/data/create-project-settings.mjs";
 import { DataError } from "@/lib/data/errors";
+import { pickCareerStoryFormat } from "@/lib/data/career-story-format-library.js";
 import { createProject } from "@/lib/data/projects";
 import { enqueueProject } from "@/lib/data/queue";
 
 const careers = ["นักดับเพลิง", "พยาบาล", "ครู", "ตำรวจ", "เชฟ", "ช่างยนต์", "นักบิน", "สัตวแพทย์"];
-const storyTypes = ["ภารกิจช่วยชีวิต", "หนึ่งวันในที่ทำงาน", "เหตุการณ์ไม่คาดฝัน", "ภารกิจสร้างแรงบันดาลใจ"];
 const tones = ["สมจริง เข้มข้น และให้กำลังใจ", "อบอุ่น มีความหวัง และเป็นธรรมชาติ", "ตื่นเต้น กระชับ และเห็นการตัดสินใจชัดเจน"];
 
 function sample<T>(items: readonly T[]): T {
   return items[Math.floor(Math.random() * items.length)];
 }
+
+// "อื่นๆ" needs a customMood free-text value to mean anything — Auto Play has no such input,
+// so it's excluded from the random draw here (picking it blind would just alias back to
+// "สร้างแรงบันดาลใจ" anyway, per career-story-format-library.js's MOOD_ALIASES).
+const autoplayMoods = CINEMATIC_MOODS.filter((mood) => mood !== "อื่นๆ");
 
 export async function POST(request: Request) {
   try {
@@ -29,10 +35,11 @@ export async function POST(request: Request) {
     const created: Array<{ project: Awaited<ReturnType<typeof createProject>>; queueItem: Awaited<ReturnType<typeof enqueueProject>> }> = [];
     for (let index = 0; index < count; index += 1) {
       const career = requestedCareer || sample(careers);
-      const storyType = sample(storyTypes);
+      const cinematicMood = sample(autoplayMoods);
+      const storyType = pickCareerStoryFormat(cinematicMood, Math.random);
       const gender = Math.random() > 0.5 ? "female" : "male";
       const project = await createProject({
-        title: `${storyType}: ${career}`,
+        title: `${cinematicMood}: ${career}`,
         career,
         gender,
         storyType,
@@ -42,6 +49,7 @@ export async function POST(request: Request) {
         videoModel: provider === "google-flow" ? requestedVideoModel : undefined,
         sceneCount,
         sceneInputs: [],
+        cinematicMood,
         summary: `Auto Play สร้างเรื่องราวอาชีพ${career}แบบ ${sceneCount} ฉาก`,
       });
       const queueItem = await enqueueProject(project.id, provider);
