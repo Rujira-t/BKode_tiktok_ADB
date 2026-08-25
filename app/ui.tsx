@@ -13,6 +13,7 @@ import { ExtensionSidebarStatus } from "./extension-sidebar-status";
 import { FlowAccountSidebarStatus } from "./flow-account-sidebar-status";
 import { LogsModal } from "./logs-modal";
 import { ThemeToggle } from "./theme-toggle";
+import { AnnouncementPopup } from "./announcement-popup";
 
 const nav = [
   { key: "dashboard", icon: LayoutDashboard, label: "Dashboard", href: "/" },
@@ -103,6 +104,7 @@ export function AppShell({ active, children }: { active: string; children: React
     <div className="main-stage">
       <main className="main-canvas" style={{ width: `${canvasWidth}px`, height: `${CANVAS_DESIGN_HEIGHT}px`, transform: `scale(${scale})` }}>{children}</main>
     </div>
+    <AnnouncementPopup user={user} />
     <LogsModal open={logsOpen} onClose={() => setLogsOpen(false)} />
   </div>;
 }

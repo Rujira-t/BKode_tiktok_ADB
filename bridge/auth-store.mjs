@@ -9,6 +9,7 @@ import crypto from "node:crypto";
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
+import * as licenseServer from "./license-server-client.mjs";
 
 const SCHEMA_VERSION = 1;
 // Exact PBKDF2 params BKode's authService.js uses — kept identical so this is a genuine port,
@@ -70,15 +71,38 @@ async function readDocument() {
 }
 
 function sanitizeUser(user) {
-  return { id: user.id, username: user.username };
+  if (!user) return null;
+  return {
+    id: user.id,
+    username: user.username,
+    displayName: user.displayName || user.username,
+    role: user.role || "user",
+    roleLabel: user.roleLabel,
+    packageId: user.packageId,
+    packageName: user.packageName,
+    maxDevices: user.maxDevices,
+    deviceCount: user.deviceCount,
+    devices: user.devices,
+    startDate: user.startDate,
+    expireDate: user.expireDate,
+    daysLeft: user.daysLeft,
+    valid: user.valid,
+  };
 }
 
 // ---- sessions: in-memory Map, sliding 12h TTL — same model as the reference (not a DB row) ----
-const sessions = new Map(); // token -> { userId, username, expiresAt }
+const sessions = new Map(); // token -> { userId, username, expiresAt, authMode, licenseToken, user }
 
-export function createSession(user) {
+export function createSession(user, extra = {}) {
+  const view = sanitizeUser(user);
   const token = crypto.randomBytes(32).toString("hex");
-  sessions.set(token, { userId: user.id, username: user.username, expiresAt: Date.now() + SESSION_TTL_MS });
+  sessions.set(token, {
+    userId: view.id,
+    username: view.username,
+    user: view,
+    expiresAt: Date.now() + SESSION_TTL_MS,
+    ...extra,
+  });
   return token;
 }
 
@@ -94,10 +118,28 @@ export function getSession(token) {
 }
 
 export function destroySession(token) {
-  sessions.delete(String(token || ""));
+  const key = String(token || "");
+  const session = sessions.get(key);
+  sessions.delete(key);
+  if (licenseServer.isEnabled() && session?.licenseToken) {
+    void licenseServer.logout(session.licenseToken);
+  }
 }
 
 export async function login(username, password) {
+  if (licenseServer.isEnabled()) {
+    const result = await licenseServer.login(username, password);
+    if (!result.ok) return { ok: false, status: result.status || 401, error: result.error };
+    const user = sanitizeUser(result.user);
+    if (!user) return { ok: false, error: "ข้อมูลผู้ใช้งานจากหลังบ้านไม่ถูกต้อง" };
+    return {
+      ok: true,
+      token: createSession(user, { authMode: "remote", licenseToken: result.token }),
+      user,
+      maxAgeSeconds: result.maxAgeSeconds,
+    };
+  }
+
   const doc = await readDocument();
   const user = doc.users.find((row) => row.username === String(username || "").trim());
   if (!user || !user.active || !verifyPasswordHash(password, user.passwordHash)) {
@@ -106,14 +148,35 @@ export async function login(username, password) {
   return { ok: true, token: createSession(user), user: sanitizeUser(user) };
 }
 
-export function currentUser(token) {
+export async function currentUser(token) {
   const session = getSession(token);
-  return session ? { id: session.userId, username: session.username } : null;
+  if (!session) return null;
+
+  if (licenseServer.isEnabled() && session.authMode === "remote") {
+    const result = await licenseServer.me(session.licenseToken);
+    if (!result.ok || !result.user) {
+      sessions.delete(String(token || ""));
+      return null;
+    }
+    const user = sanitizeUser(result.user);
+    const current = sessions.get(String(token || ""));
+    if (current && user) {
+      current.user = user;
+      current.username = user.username;
+      current.userId = user.id;
+    }
+    return user;
+  }
+
+  return session.user || { id: session.userId, username: session.username };
 }
 
 export async function changePassword(token, currentPassword, newPassword) {
   const session = getSession(token);
   if (!session) return { ok: false, error: "เซสชันหมดอายุ กรุณาเข้าสู่ระบบใหม่" };
+  if (licenseServer.isEnabled() && session.authMode === "remote") {
+    return { ok: false, error: "กรุณาเปลี่ยนรหัสผ่านจากระบบหลังบ้าน" };
+  }
   const doc = await readDocument();
   const user = doc.users.find((row) => row.id === session.userId);
   if (!user || !verifyPasswordHash(currentPassword, user.passwordHash)) {

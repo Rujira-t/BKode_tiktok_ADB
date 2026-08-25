@@ -6,6 +6,13 @@ $npmPath = (Get-Command npm.cmd -ErrorAction Stop).Source
 $bridgeProcess = $null
 $adbBridgeProcess = $null
 
+if (-not $env:FLOWBLUE_AUTH_MODE) {
+  $env:FLOWBLUE_AUTH_MODE = "remote"
+}
+if (-not $env:FLOWBLUE_LICENSE_SERVER_URL) {
+  $env:FLOWBLUE_LICENSE_SERVER_URL = "http://127.0.0.1:3100"
+}
+
 try {
   Write-Host "[Blue Viral] Starting Local Bridge..."
   $bridgeProcess = Start-Process `

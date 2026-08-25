@@ -23,6 +23,7 @@ import { getPageSettings, overwritePageSettings } from "./page-settings-store.mj
 import { deleteCharacterLog, getCharacterLog, overwriteCharacterLog } from "./character-log-store.mjs";
 import { assertPromptApiKeyConfigured, deleteApiKey, getApiKeyStatus, saveApiKeys, testApiKey } from "./api-key-store.mjs";
 import { changePassword as changeAuthPassword, currentUser, destroySession, login as authLogin } from "./auth-store.mjs";
+import { announcements as licenseAnnouncements } from "./license-server-client.mjs";
 import {
   addTikTokPostLog,
   deleteTikTokAccount,
@@ -726,7 +727,7 @@ const server = http.createServer(async (request, response) => {
     try {
       const input = await body(request);
       const result = await authLogin(input.username ?? input.user, input.password);
-      return json(response, result.ok ? 200 : 401, result, origin);
+      return json(response, result.ok ? 200 : result.status || 401, result, origin);
     } catch (error) {
       return json(response, 400, { ok: false, error: cleanError(error) }, origin);
     }
@@ -738,8 +739,16 @@ const server = http.createServer(async (request, response) => {
   }
   if (request.method === "GET" && url.pathname === "/api/auth/me") {
     if (!WEB_ORIGINS.has(origin)) return json(response, 403, { ok: false, error: "origin is not allowed" }, origin);
-    const user = currentUser(bearerToken(request));
+    const user = await currentUser(bearerToken(request));
     return user ? json(response, 200, { ok: true, user }, origin) : json(response, 401, { ok: false, error: "session expired" }, origin);
+  }
+  if (request.method === "GET" && url.pathname === "/api/auth/announcements") {
+    if (!WEB_ORIGINS.has(origin)) return json(response, 403, { ok: false, error: "origin is not allowed" }, origin);
+    const token = bearerToken(request);
+    const user = await currentUser(token);
+    if (!user) return json(response, 401, { ok: false, error: "session expired" }, origin);
+    const result = await licenseAnnouncements();
+    return json(response, result.ok ? 200 : result.status || 502, result, origin);
   }
   if (request.method === "POST" && url.pathname === "/api/auth/change-password") {
     if (!WEB_ORIGINS.has(origin)) return json(response, 403, { ok: false, error: "origin is not allowed" }, origin);
