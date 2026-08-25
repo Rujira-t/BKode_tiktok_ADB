@@ -54,7 +54,7 @@ export default function LoginClient() {
                 <input
                   id="login-username"
                   type="text"
-                  placeholder="admin"
+                  placeholder="กรอกชื่อผู้ใช้"
                   value={username}
                   onChange={(e) => setUsername(e.target.value)}
                   autoComplete="username"
